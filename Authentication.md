@@ -5,7 +5,7 @@ We should avoid centralized collection of user data. That means:
 * No passwords
 * No collecting email or SMS
  
-Nostr authentication is handled by public/private keys via [NIP 06](https://github.com/nostr-protocol/nips/blob/master/06.md). Basically, holding a private key means you provably own the public key and any events associated with it.
+Nostr authentication is handled by public/private keys via [NIP-06](https://github.com/nostr-protocol/nips/blob/master/06.md). Basically, holding a private key means you provably own the public key and any events associated with it.
 
 Right now, most Nostr clients ask users to enter their private key. Given most Nostr clients are in alpha/beta status with no security testing, that is a recipe for leaked keys en masse.
 
@@ -19,5 +19,5 @@ For now we will not allow entering private keys to log in. A new keypair will be
 
 After that we can add auth features in this order:
 1. Back up your keys (npub/nsec)
-2. Import your backup key - (This will be an nsec key so conceivably would allow users to import nsec's generated elsewhere. So will need to display a warning that importing keys from other apps is not recommended.)
-3. Linking other identities via NIP26 or similar
+2. Import your backup key (This will be an nsec key so conceivably would allow users to import nsec's generated elsewhere. So will need to display a warning that importing keys from other apps is not recommended.)
+3. Linking other identities via NIP-26 or similar
