@@ -3,7 +3,7 @@ Let's think about how users should log in.
 We should avoid centralized collection of user data. That means:
 
 * No passwords
-* No collecting email or SMS
+* No collecting email or phone numbers
  
 Nostr authentication is handled by public/private keys via [NIP-06](https://github.com/nostr-protocol/nips/blob/master/06.md). Basically, holding a private key means you provably own the public key and any events associated with it.
 
