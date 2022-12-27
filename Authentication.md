@@ -15,7 +15,7 @@ Some combination of delegated event signing via [NIP-26](https://github.com/nost
 
 In the short term, we want the simplest path to a usable app while avoiding security no-nos like handling private keys of established identities.
 
-For now we will not allow entering private keys to log in. A new keypair will be generated for each user with keys will be saved to local encrypted device storage (via Expo's [SecureStore](https://docs.expo.dev/versions/latest/sdk/securestore/)). 
+For now we will not allow entering private keys to log in. A new keypair will be generated for each user with keys saved to local encrypted device storage (via Expo's [SecureStore](https://docs.expo.dev/versions/latest/sdk/securestore/)). 
 
 After that we can add auth features in this order:
 1. Back up your keys (npub/nsec)
