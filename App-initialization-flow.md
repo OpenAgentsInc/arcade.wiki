@@ -1,4 +1,14 @@
-* When running `expo start`, Expo looks in `package.json` for the `main` field to use as entry point, which for us is `index.js`.
-* `index.js` imports the `App` component from `src/App` and registers it with Expo via `registerRootComponent`.
-  * registerRootComponent calls AppRegistry.registerComponent('main', () => App);
-  * It also ensures that whether you load the app in Expo Go or in a native build, the environment is set up appropriately
+- When running `expo start`, Expo looks in `package.json` for the `main` field to use as entry point, which for us is `index.js`.
+- `index.js` imports the `App` component from `src/App` and registers it with Expo via `registerRootComponent`.
+  - registerRootComponent calls AppRegistry.registerComponent('main', () => App);
+  - It also ensures that whether you load the app in Expo Go or in a native build, the environment is set up appropriately
+- `src/App.tsx`
+  - Uses a `RootStore` object for managing state
+  - Sets up `RootStore` asynchronously with a `useEffect` hook when component is first mounted
+  - Displays a `Loading` component while app is loading and `RootStore` is being set up
+  - Renders a `PaperProvider` component wrapped around a `RootStoreProvider` component, which is in turn wrapped around a `SafeAreaProvider` component
+    - `PaperProvider` component is from the `react-native-paper` library
+    - `RootStoreProvider` component provides the `RootStore` object to child components
+    - `SafeAreaProvider` component provides padding at the edges of the screen
+  - Renders a `Navigation` component inside the `SafeAreaProvider` component, responsible for rendering the app's navigation structure
+  - Has a `StatusBar` component from the `expo-status-bar` library, used to control the appearance of the device's status bar
