@@ -12,3 +12,10 @@
     - `SafeAreaProvider` component provides padding at the edges of the screen
   - Renders a `Navigation` component inside the `SafeAreaProvider` component, responsible for rendering the app's navigation structure
   - Has a `StatusBar` component from the `expo-status-bar` library, used to control the appearance of the device's status bar
+- `src/navigation/index.tsx`
+  - Imports `RootNavigator` and `UnauthedNavigator` components
+  - Exports a `Navigation` component that:
+    - Observes a `user` object from the `root-store`
+    - Uses a `useEffect` hook to update the Nostr service with the user's public and private keys when they change in the store
+    - Renders a `NavigationContainer` component with a `LinkingConfiguration` object and a `navTheme` object
+    - Inside the `NavigationContainer`, renders either the `RootNavigator` or `UnauthedNavigator` component based on whether the `user` is authenticated or not
