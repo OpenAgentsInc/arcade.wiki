@@ -63,5 +63,42 @@ src/
     |   ├── screens/
     |   |   ├── Login.tsx
     |   |   |   - Login screen
-    |
+    |   |   ├── Signup.tsx
+    |   |   |   - Signup screen
+    |   |   └── TwoStepVerification.tsx
+    |   |       - Two-step verification screen
+    |   └── components/
+    |       ├── LoginForm.tsx
+    |       |   - Form for logging in
+    |       |   - Renders an email input, password input, and login button
+    |       ├── SignupForm.tsx
+    |       |   - Form for signing up
+    |       |   - Renders a name input, email input, password input, and signup button
+    |       └── TwoStepVerificationForm.tsx
+    |           - Form for completing two-step verification
+    |           - Renders a verification code input and submit button
+    └── chat/
+        ├── components/
+        |   ├── ChannelHeader.tsx
+        |   |   - Header with channel metadata & actions
+        |   |   - Renders a back button, channel name, and channel avatar
+        |   ├── Message.tsx
+        |   |   - An individual message
+        |   |   - Renders sender's name, message text, and timestamp
+        |   ├── MessageInput.tsx
+        |   |   - Text input for new message
+        |   |   - Renders a text input, file attachment button, and send button
+        |   └── MessageList.tsx
+        |       - Show a list of Messages
+        |       - Renders a list of Message components using a FlatList
+        |       - Pulls in messages via useMessages() hook
+        └── screens/
+            ├── Channel.tsx
+            |   - Channel screen with ChannelHeader, MessageList, MessageInput
+            ├── Group.tsx
+            |   - Group screen with GroupHeader, MessageList, MessageInput
+            ├── SecretChat.tsx
+            |   - Secret chat screen with SecretChatIndicator, MessageList, MessageInput
+            └── Settings.tsx
+                - Settings screen with ThemeToggler, TwoStepVerificationForm, PasscodeLockForm
 ```
