@@ -38,5 +38,30 @@ src/
 |   |   - Hook for interacting with a calendar within a chat
 |   |   - Provides functions for creating and deleting events, as well as viewing a calendar
 |   ├── useLocation.tsx
-|   |   - Hook for sharing and viewing location within a
+|   |   - Hook for sharing and viewing location within a chat
+|   |   - Provides functions for sending and receiving location data
+|   ├── useMentions.tsx
+|   |   - Hook for mentioning users within a chat
+|   |   - Provides functions for mentioning users and rendering their names
+|   ├── usePolls.tsx
+|   |   - Hook for creating and interacting with polls within a chat
+|   |   - Provides functions for creating polls, voting, and viewing results
+|   ├── useQuickReplies.tsx
+|   |   - Hook for using quick replies within a chat
+|   |   - Provides functions for saving and reusing common responses
+|   ├── useSavedMessages.tsx
+|   |   - Hook for saving and accessing saved messages
+|   |   - Provides functions for saving and unsaving messages, as well as viewing a list of saved messages
+|   ├── useScheduledMessages.tsx
+|   |   - Hook for scheduling messages to be sent at a later time
+|   |   - Provides functions for scheduling and canceling scheduled messages
+|   └── useSecretChats.tsx
+|       - Hook for creating and interacting with secret chats
+|       - Provides functions for creating secret chats, setting self-destruct timers, and viewing chat history
+└── views/
+    ├── auth/
+    |   ├── screens/
+    |   |   ├── Login.tsx
+    |   |   |   - Login screen
+    |
 ```
