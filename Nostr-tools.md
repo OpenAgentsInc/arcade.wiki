@@ -1,4 +1,4 @@
-We need to adapt existing Nostr tooling for use in cross-platform apps because no existing libraries work well with React Native for Android, iOS and web.
+We need to adapt existing Nostr tooling for use in cross-platform apps because no current library or client tooling works well as-is with React Native for Android, iOS and web.
 
 We'll reuse as much existing code as we can, primarily from:
 
