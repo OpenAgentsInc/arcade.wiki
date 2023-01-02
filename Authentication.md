@@ -20,4 +20,5 @@ For now we will not allow entering private keys to log in. A new keypair will be
 After that we can add auth features in this order:
 1. Back up your keys (npub/nsec)
 2. Import your backup key (This will be an nsec key so conceivably would allow users to import nsec's generated elsewhere. So will need to display a warning that importing keys from other apps is not recommended.)
-3. Linking other identities via NIP-26 or similar
+3. Support for web extension wallets like nos2x and Alby
+4. Linking other identities via NIP-26 or similar
