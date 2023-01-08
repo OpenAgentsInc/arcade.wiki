@@ -13,3 +13,12 @@
   - It checks whether a user is authed via `useAuthed() and returns either the AuthedNavigator or UnauthedNavigator
 - `packages/app/features/user/useAuthed.ts`
   - Checks for the presence of privateKey and publicKey in the app's store and returns whether or not they are present. If they are not present, the hook checks local storage for the keys and, if they are found, adds them to the store.
+- `packages/app/navigation/native/unauthed-navigator.tsx` contains the UnauthedNavigator
+  - HomeScreen
+  - CreateAccountScreen
+  - LoginScreen
+- `packages/app/navigation/native/authed-navigator.tsx` contains the AuthedNavigator
+  - ChatNavigator
+    - ChannelsScreen
+    - ChannelScreen
+  - SettingsScreen
