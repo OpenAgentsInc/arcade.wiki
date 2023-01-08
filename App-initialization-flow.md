@@ -1,4 +1,9 @@
-(wip - native)
+# new tamagui-expo flow
+- `yarn start` looks in default entry file `index.js`
+- `index.js` imports the `App` component from `./src/App` and registers it with Expo via `registerRootComponent`.
+
+
+# native flow of tamagui/solito monorepo - deprecated:
 
 - Running `yarn native` calls `yarn start` in the Expo project in `apps/expo`
 - That calls `expo start` which looks in `package.json` for the `main` field to use as entry point, which  is `index.js`
