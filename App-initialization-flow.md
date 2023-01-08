@@ -11,6 +11,8 @@
 - `packages/app/provider/index.tsx` contains the Tamagui providers and NavigationProvider with NavigationContainer & linking
 - `packages/app/navigation/native/index.tsx` contains NativeNavigation
   - It checks whether a user is authed via `useAuthed() and returns either the AuthedNavigator or UnauthedNavigator
+- `packages/app/features/user/useAuthed.ts`
+  - Checks for the presence of privateKey and publicKey in the app's store and returns whether or not they are present. If they are not present, the hook checks local storage for the keys and, if they are found, adds them to the store.
 
 
 
