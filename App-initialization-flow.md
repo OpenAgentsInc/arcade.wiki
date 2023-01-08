@@ -1,3 +1,18 @@
+(new, wip - starts focused on native flow)
+
+- Running `yarn native` calls `yarn start` in the Expo project in `apps/expo`
+- That calls `expo start` which looks in `package.json` for the `main` field to use as entry point, which  is `index.js`
+- `index.js` imports the `App` component from `./App` and registers it with Expo via `registerRootComponent`.
+- `App.tsx`:
+  - imports `text-encoding-polyfill` needed for `nostr-tools` to work on mobile
+  - calls the `useCachedResources()` hook which sets up fonts and hides the splash screen when ready
+  - calls the `useExpoUpdates()` hook which checks Expo servers for over-the-air updates; currently every 3 seconds - will need to change that soon
+  - Returns the main Tamagui provider component, which wraps the StatusBar and the Navigation container
+- `packages/app/provider/index.tsx`
+
+
+
+
 (accurate before switch to Tamagui)
 
 - When running `expo start`, Expo looks in `package.json` for the `main` field to use as entry point, which for us is `index.js`.
