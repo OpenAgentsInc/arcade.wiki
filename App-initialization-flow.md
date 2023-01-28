@@ -1,8 +1,9 @@
 # new tamagui-expo flow
 - `yarn start` looks in default entry file `index.js`
 - `index.js` imports the `App` component from `./src/App` and registers it with Expo via `registerRootComponent`.
-- `src/App.tsx` loads fonts and returns HomeScreen (temp) wrapped in Provider
-- `src/provider/index.tsx` has the TamaguiProvider with defaultTheme dark and StatusBar
+- `src/App.tsx` loads fonts and returns NativeNavigation wrapped in tamagui Provider
+  - `lib/tamagui/index.tsx` has the TamaguiProvider with defaultTheme dark and StatusBar
+- `src/navigation/index.tsx` exports NativeNavigation which, based on `useAuthed()`, returns UnauthedNavigator or AuthedNavigator
 
 
 # native flow of tamagui/solito monorepo - deprecated:
