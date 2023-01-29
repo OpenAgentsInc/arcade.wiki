@@ -4,6 +4,7 @@
 - `src/App.tsx` loads fonts and returns NativeNavigation wrapped in tamagui Provider
   - `lib/tamagui/index.tsx` has the TamaguiProvider with defaultTheme dark and StatusBar
 - `src/navigation/index.tsx` exports NativeNavigation which, based on `useAuthed()`, returns UnauthedNavigator or AuthedNavigator
+- `src/navigation/AuthedNavigator.tsx` starts on `FirstLoadScreen` which loads initial messages and resets to TabNavigator when done
 
 
 # native flow of tamagui/solito monorepo - deprecated:
