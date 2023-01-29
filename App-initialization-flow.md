@@ -4,7 +4,8 @@
 - `src/App.tsx` loads fonts and returns NativeNavigation wrapped in tamagui Provider
   - `lib/tamagui/index.tsx` has the TamaguiProvider with defaultTheme dark and StatusBar
 - `src/navigation/index.tsx` exports NativeNavigation which, based on `useAuthed()`, returns UnauthedNavigator or AuthedNavigator
-- `src/navigation/AuthedNavigator.tsx` starts on `FirstLoadScreen` which loads initial messages and resets to TabNavigator when done
+- `src/navigation/AuthedNavigator.tsx` starts on `FirstLoadScreen` which waits for initial events to load and resets to TabNavigator when done
+  - The event subscriptions themselves are set up in `lib/nostr/relaypool/useRelayPool.ts`
 
 
 # native flow of tamagui/solito monorepo - deprecated:
