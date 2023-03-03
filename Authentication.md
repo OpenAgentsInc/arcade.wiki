@@ -25,3 +25,15 @@ After that we can add auth features in this order:
 - [ ] Linking other identities via NIP-26 or similar
 - [ ] Later when we [re-add web support](https://github.com/ArcadeLabsInc/arc#web-support): Support for web extension wallets like nos2x and Alby
 
+## App/API Authentication Handshake
+1. In Arc app, user generates new NIP-06 keypair or enters backup nsec
+2. App will request a nonce from the API via POST /nonce, passing in pubkey and device_name
+3. Route::post('/nonce', [LoginController::class, 'nonce']);
+4. LoginController@nonce creates nonce, saves to nonces table with timestamps and pubkey and device_name, returns it to the app
+5. App signs a proof with that nonce
+6. App sends a POST to /login with pubkey, device_name, nonce, proof
+7. Route::get('/login', [LoginController::class, 'apiLogin'];
+8. LoginController@apiLogin validates expecting pubkey, device_name, nonce, proof, checks to ensure the proof includes the nonce signed by the key associated with the pubkey, and checks if the current time is within ~3 seconds of the creation of the nonce (looking up the created_at of that nonce in the nonces table), and that pubkey/device_name match
+9. Assuming validation succeeds, LoginController creates the api token and returns it to the app
+10. App saves it in securestore and relevant app store context and uses it for every API request
+11. When app logs out, that token is deleted from app's store and securestorage
