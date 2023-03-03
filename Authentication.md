@@ -20,7 +20,7 @@ For now we will not allow entering private keys to log in. A new keypair will be
 After that we can add auth features in this order:
 - [x] Back up your keys (npub/nsec)
 - [x] Import your backup key (This will be an nsec key so conceivably would allow users to import nsec's generated elsewhere. So will need to display a warning that importing keys from other apps is not recommended.)
-- [ ] [Nostr Connect](https://github.com/nostr-connect/connect#-for-wallet-developers)
+- [x] [Nostr Connect](https://github.com/nostr-connect/connect#-for-wallet-developers)
 - [ ] Linking other identities via NIP-26 or similar
 - [ ] Later when we [re-add web support](https://github.com/ArcadeLabsInc/arc#web-support): Support for web extension wallets like nos2x and Alby
 
