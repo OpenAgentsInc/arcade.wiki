@@ -13,4 +13,4 @@ The Arcade MVP is a web app and Nostr client implementing:
 - [Expo](https://expo.dev/) (wraps [react-native-web](https://necolas.github.io/react-native-web/))
 - [expo-router](https://expo.github.io/router/docs)
 - [Tamagui](https://tamagui.dev/) for cross-platform components
-- Authentication via [NIP-06](https://github.com/nostr-protocol/nips/blob/master/06.md) only
+- Authentication via [NIP-06](https://github.com/nostr-protocol/nips/blob/master/06.md) nsec only
