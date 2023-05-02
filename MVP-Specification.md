@@ -23,3 +23,4 @@ It is a Nostr client which implements:
 - [expo-router](https://expo.github.io/router/docs)
 - [Tamagui](https://tamagui.dev/) for cross-platform components
 - No backend except Nostr relays/L2s
+- State: Zustand or Jotai
