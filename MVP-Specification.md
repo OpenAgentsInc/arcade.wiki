@@ -24,3 +24,8 @@ It is a Nostr client which implements:
 - [Tamagui](https://tamagui.dev/) for cross-platform components
 - No backend except Nostr relays/L2s
 - State: Zustand or Jotai
+
+## Post-MVP Buildout
+- [NIP-15](https://github.com/nostr-protocol/nips/blob/master/15.md) - Marketplaces
+- [NIP-12](https://github.com/nostr-protocol/nips/blob/master/12.md) - Geohashed posts
+- [NIP-32](https://github.com/nostr-protocol/nips/pull/46) - Reputation
