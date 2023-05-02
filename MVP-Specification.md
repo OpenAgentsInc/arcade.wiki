@@ -12,11 +12,11 @@ It is a Nostr client which implements:
 - [NIP-04](https://github.com/nostr-protocol/nips/blob/master/04.md) - Encrypted direct messages
 - [NIP-57](https://github.com/nostr-protocol/nips/blob/master/57.md) - Lightning zaps
 - [NIP-47](https://github.com/nostr-protocol/nips/pull/406) - Nostr Wallet Connect
+- [NIP-06](https://github.com/nostr-protocol/nips/blob/master/06.md) - Authentication
 
 ## Tech stack
 - React/TypeScript
 - [Expo](https://expo.dev/) (wraps [react-native-web](https://necolas.github.io/react-native-web/))
 - [expo-router](https://expo.github.io/router/docs)
 - [Tamagui](https://tamagui.dev/) for cross-platform components
-- Authentication via [NIP-06](https://github.com/nostr-protocol/nips/blob/master/06.md) `nsec` only
 - No backend except Nostr relays/L2s
