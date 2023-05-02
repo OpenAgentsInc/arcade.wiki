@@ -1,1 +1,1 @@
-The wiki
+The Arcade wiki
