@@ -10,5 +10,6 @@ The Arcade MVP is a web app and Nostr client implementing:
 
 ## Tech stack
 - React/TypeScript
-- [Expo](https://expo.dev/), wrapping react-native-web
+- [Expo](https://expo.dev/) (wraps [react-native-web](https://necolas.github.io/react-native-web/))
+- [expo-router](https://expo.github.io/router/docs)
 - [Tamagui](https://tamagui.dev/) for cross-platform components
