@@ -3,9 +3,9 @@ Here we specify our minimum viable product (MVP).
 ## Summary
 
 The Arcade MVP is a web app enabling users to:
-- Create, join, leave, share, and invite to chat channels
-- Send encrypted private messages to each other
-- Send Lightning payments to each other
+- Create, join, leave, & share chat channels
+- Send encrypted direct messages
+- Send and receive Lightning tips 
 
 ## Nostr integration
 
