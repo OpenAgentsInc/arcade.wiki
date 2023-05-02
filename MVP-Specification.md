@@ -2,7 +2,13 @@ Here we specify our minimum viable product (MVP).
 
 ## Summary
 
-The Arcade MVP is a web app and Nostr client implementing:
+The Arcade MVP is a web app enabling users to:
+- Create, join, leave, share, and invite to chat channels
+- View user profiles
+- Send encrypted private messages to each other
+- Send Lightning payments to each other
+
+Nostr client implementing:
 - [NIP-28](https://github.com/nostr-protocol/nips/blob/master/28.md) - Public chat channels
 - [NIP-04](https://github.com/nostr-protocol/nips/blob/master/04.md) - Encrypted direct messages
 - [NIP-57](https://github.com/nostr-protocol/nips/blob/master/57.md) - Lightning zaps
