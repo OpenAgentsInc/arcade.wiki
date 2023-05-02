@@ -30,5 +30,9 @@ It is a Nostr client which implements:
 - [NIP-12](https://github.com/nostr-protocol/nips/blob/master/12.md) - Geohashed posts
 - [NIP-32](https://github.com/nostr-protocol/nips/pull/46) - Reputation
 
+## Wireframes
+
+Not final; use as inspiration
+
 ![mvp1](https://user-images.githubusercontent.com/14167547/235786600-63922919-19e8-496b-bfff-6ad098430cfa.png)
 
