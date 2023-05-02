@@ -7,6 +7,8 @@ The Arcade MVP is a web app enabling users to:
 - Send encrypted private messages to each other
 - Send Lightning payments to each other
 
+## Nostr integration
+
 It is a Nostr client which implements:
 - [NIP-28](https://github.com/nostr-protocol/nips/blob/master/28.md) - Public chat channels
 - [NIP-04](https://github.com/nostr-protocol/nips/blob/master/04.md) - Encrypted direct messages
