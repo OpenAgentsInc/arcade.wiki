@@ -32,7 +32,9 @@ It is a Nostr client which implements:
 
 ## Wireframes
 
-Not final; use as inspiration
+Not final; use as inspiration. Ignore 'pinned' for now
 
 ![mvp1](https://user-images.githubusercontent.com/14167547/235786600-63922919-19e8-496b-bfff-6ad098430cfa.png)
+
+![mvp2](https://user-images.githubusercontent.com/14167547/235787106-a7206db6-c926-40cb-8bbe-cfbaa7af1f23.png)
 
