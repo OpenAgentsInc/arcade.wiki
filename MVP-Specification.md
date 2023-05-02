@@ -1,1 +1,1 @@
-yo
+Here we specify our minimum viable product (MVP).
