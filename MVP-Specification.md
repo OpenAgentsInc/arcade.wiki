@@ -3,7 +3,7 @@ Here we specify our minimum viable product (MVP).
 ## Summary
 
 The Arcade MVP is a web app and Nostr client implementing:
-- NIP-28 (public chat)
-- NIP-04 (encrypted DMs)
-- NIP-57 (Lightning zaps)
-- NIP-47 (Nostr Wallet Connect)
+- [NIP-28](https://github.com/nostr-protocol/nips/blob/master/28.md) (public chat)
+- [NIP-04](https://github.com/nostr-protocol/nips/blob/master/04.md) (encrypted direct messages)
+- [NIP-57](https://github.com/nostr-protocol/nips/blob/master/57.md) (Lightning zaps)
+- [NIP-47](https://github.com/nostr-protocol/nips/pull/406) (Nostr Wallet Connect)
