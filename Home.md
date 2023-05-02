@@ -1,1 +1,1 @@
-Welcome to the Arc wiki!
+The wiki
