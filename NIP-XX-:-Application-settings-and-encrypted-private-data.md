@@ -6,8 +6,8 @@ Use Replaceable Events for Settings
 
 This NIP encourages applications to use NIP-33 events to store application-specific data, rather than overloading kind-0.
 
-**Problem 1:** Applications currently overload kind-0 events and wind up stepping on each-other's settings
-**Problem 2:** Not all settings should be public information
+ - **Problem 1:** Applications currently overload kind-0 events and wind up stepping on each-other's settings
+ - **Problem 2:** Not all settings should be public information
 
 Implementation
 --------------
