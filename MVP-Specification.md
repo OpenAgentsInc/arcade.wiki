@@ -28,6 +28,7 @@ It is a Nostr client which implements:
 - [NIP-15](https://github.com/nostr-protocol/nips/blob/master/15.md) - Marketplaces
 - [NIP-12](https://github.com/nostr-protocol/nips/blob/master/12.md) - Geohashed posts
 - [NIP-32](https://github.com/nostr-protocol/nips/pull/46) - Reputation
+- Allow multiple logins/identities
 
 ## Wireframes
 
