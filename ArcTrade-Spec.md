@@ -1,0 +1,348 @@
+# Buy/Sell Bitcoin Using Nostr
+
+This specification describes ArcTrade a decentralized platform for buying and selling Bitcoin using Nostr. The platform aims to provide a secure, user-friendly, and censorship-resistant solution for peer-to-peer Bitcoin trading following the closures of popular platforms like Paxful and LocalBitcoins. By using Nostr, the platform facilitates seamless transactions between users without hosting orderbooks, wallets, or directly mediating trades.
+
+Initially focused on Bitcoin trading, the platform will enable users to select channels based on their currency interests, post buy/sell offers, and engage in secure, reputation-based trading with other users. Additionally, privacy and reputation management features ensure that users maintain their desired level of anonymity while establishing trust within the trading community. ArcTrade will serve as a foundation for developing an expansive, decentralized marketplace for various products, services, and digital assets.
+
+### Basic UX
+
+#### Sign up
+
+- Enter a Nostr private key or connect an Alby account
+
+#### Select a channel
+
+- Client automatically connects to the META channel. This channel contain a LIST of channels where orders can be posted.
+- Channels are, initially, simply a list of currency pairs (USD/BTC).
+- User selects currencies they are interested in. Saved in-browser and also published as **metadata** on the user's profile.
+- User selects payment methods that are interested in
+- Feed of proposed sales and purchases are downloaded and aggregated from the channel for the currency of interest. Feed request is filtered by currency and payment method by the server as a "search" (attributes are added to messages so they can be filtered). Client must also filter.
+
+```mermaid
+graph TD
+    A[User] -->|Select currencies & payment methods| B(Discover Channels)
+    B --> C{Filter Offers}
+    C -->|Currency| D[Filter by Currency Pair]
+    C -->|Payment Method| E[Filter by Payment Method]
+    D -.-> F(Aggregate Filtered Offers)
+    E -.-> F
+    F --> G[Display Relevant Offers]
+```
+
+#### Post a "Sell Offer"
+
+- Enter the amount in (Bitcoin or Currency)
+   - Enter the exchange rate
+   	 - Suggested exchange rate is supplied by the client
+   		 - Looks up feed of existing buyers from the channel and the rates they are willing to buy, proposes the highest amount available.  
+   		 - Looks up the current exchange rate from popular public API's.   
+   		 - If the highest bidder is more than 2% deviant from the current exchange, uses 2% (configurable) spread instead
+   - Enter the preferred payment methods (defaults to user-selected defaults)
+   	 - Paypal, venmo, cash-deposit, cashapp, in-person are presented. Appropriate details are requested for each app. No need to validate at this right now. Better UX can be built around payment methods over time.
+- Message is posted to the channel and timestamped with current GMT time synced from NIST.   
+- JSON Structure of a "sell bitcoin offer" message is as follows:
+```
+{
+    "type": "swap",
+    "from": "btc",
+    "to": "usd",
+    "amount": 1.2
+    "rate": 29,000,
+    "country": "us",
+    "region": "ny",
+    "city": "new york",
+    "payment": {
+        "type": "in-person",
+        "details": [arbitrary text describing more info on payment]
+    }
+}
+```
+#### Post a "Buy Offer"
+
+- Similar workflow as selling bitcoin, except you're posting the message as a "buyer".
+- Still a "swap" (currency for currency)
+- Example:
+```
+{
+    "from": "usd",
+    "to": "btc",
+    "amount": 0.3,
+    "rate": 28,000,
+    "payment": {
+        "type": "cash-deposit",
+        "details": "within 24 hours or sale will be cancelled"
+    }
+}
+```
+#### Browse Offers
+
+- Buys and sells are aggregated as a simple list, ordered by best price, and filtered by the user's criteria
+-  Reputation is shown alongside the offers
+- For example:
+
+  | Bids                            | Offers                              |
+  |---------------------------------|-------------------------------------|
+  | 1 B @ $28,000, 100% rep (US)    | 0.35 B @ $30,000, 90% rep (US)      |
+  | 0.1 B @ $27,900, 95% rep (US)   | 1.35 B @ $30,100, 95% rep (GB)      |
+
+- Users can click on any bid or offer, and accept the offer, selecting the payment method that they prefer.
+
+- Acceptance causes a message to get sent to the counterparty, and a message posted to the channel saying it's **proposed**
+- Bids/Offers that have been **proposed** are marked as yellow or some distinctive color.
+- If your client receives an **proposed** order, you are shown the reputation of the requestor, as well as the number of orders they have done. The user can then **accept** the order.
+- Bids/Offers that have been **accepted** are removed from active display, but can be viewed separately (completed deals) and can still be used for pricing if no newer data is available, for example.
+
+```mermaid
+graph LR
+A(Client Bid) -- NIP28 --> B((Relay)) --> D(Aggregate)
+C(Client Offer) -- NIP28 --> B
+D(Aggregate) --> E[Order Table]
+```
+
+#### Accepted Bids & Offers
+
+Accepted orders are shown in a special section called "Accepted Orders"
+
+- This must be highlighted in a way that the user knows that action has to be taken
+- Users are given the ability to chat directly with the person who wants to make the deal
+- An **escrow service** can be used to complete the deal 
+   - Escrow services follow a similar protocol, accepting payment in fiat, and approving the **transfer of bitcoin** with reduced risk
+   - Escrow services also have reputation, the number of completed deals
+   - Escrow services may choose to have public facing websites, appropriate legal status as needed, or not
+   - This is likely a "version 2" feature for now.
+
+#### Rejecting or Finalizing Orders
+
+- Users who fail to complete the sale can "reject" the order. Users are given the option to rate the counterparty at this time.
+- Users who complete the sale can "finalize" the order. Users are given the option to rate the counterparty at this time.
+
+## Settings
+
+ - user makes a number of SETTINGS
+    - examples include, payment preferences, currencies, lightning address, bitcoin address
+    - encrypted with the user's public key
+    - published to the user's relays ENCRYPTED as a REPLACE event
+    - tagged as settings (somehow need NIP help here)
+    - loaded at startup if not already present and cached in the browser or in the app's local storage
+    - TIMESTAMPED and SEQUENCED (both).   
+    - for now, just use the latest timestamp.   we can assume GMT is good enough for now.   the sequence can be used to resolve race conditions if the timestamps are too close (tbd)
+    - we should assume the user has a good time source
+    - this won't affect the app much
+    - allows sync between app installs, web clients
+
+## Trading Protocol Integration
+
+The meta channel is the root of all Arcade trading channels.
+
+**Meta channel - kind 40:**
+
+```
+content: json{
+ name: ArcTrade Exchange
+ about: A decentralized currency swap
+ picture: on-brand.png
+}
+```
+
+Each currency pair is a meta channel message kind 42 AND a channel kind 40
+
+**Currency pair listing in meta channel kind 42:**
+
+```
+content: BTC/USD
+tags:
+ [e, meta channel kind 40 event id, relay url, "root"]
+ [r, currency pair channel kind 40 event id, relay url] // r for reference
+ [c, "btc", "usd"] // c for currency pair
+```
+
+**Currency pair channel kind 40:**
+
+```
+content: json{
+ name: BTC/USD,
+ about: Buy and sell orders for BTC/USD,
+ picture: arcade-on-brand-currency-pair.png
+}
+tags:
+ [c, "btc", "usd"]
+ [m, meta channel kind 40 event id, relay url] // m for meta. pointer back to meta channel. Not necessary but feels correct.
+```
+
+## Making a Listing
+
+It may be confusing to think of "buys" and "sells" when really these are the same data structure - a **listing**:
+
+**Example 1: listing kind 42 (sell btc for usd, AKA buy usd for btc):**
+
+```
+content: json{
+ type: swap 
+ from: btc // I am giving this
+ to: usd // I am receiving this
+ amount: 120_000_000 // denominated in `from` (satoshis)
+ rate: 0.000_29 // desired exchange rate denominated in `to` (dollars) per `from` (satoshis), aka, $29,000 / 100,000,000 sats.
+ payment: [ "in-person", "Venmo", "PayPal", "Wire" ] // acceptable methods of receiving `to`
+}
+tags:
+ [c, "btc", "usd"]
+ [e, currency pair channel kind 40 event id, relay url, "root"]
+ [g, geohash of meeting place] // only required if in-person is an accepted method. Recommended to be between 3 and 5 digits of precision: https://youtu.be/UaMzra18TD8?t=21 
+```
+
+**Example 2: listing kind 42 (sell usd for btc, AKA buy btc for usd):**
+
+```
+content: json{
+ type: swap
+ from: usd 
+ to: btc
+ amount: 250 // denominated in `from` (dollars)
+ rate: 3448 // desired exchange rate denominated in `to` (satoshis) per `from` (dollars), aka, 100,000,000sats / $29,000
+ payment: [ "lightning" ] // acceptable methods of receiving `to`
+}
+tags:
+ [c, "btc", "usd"]
+ [e, currency pair channel kind 40 event id, relay url, "root"]
+```
+
+Amount * rate = expected value of trade (denominated in `to`)
+
+## Making an Offer on a Listing
+
+To make an offer, submit a reply to a listing and send a direct message to the counterparty.
+
+**Offer (reply kind 42)**
+
+```
+content: "offer"
+tags:
+ [e, currency pair channel kind 0 event id, relay url, "root"]
+ [e, listing event id, relay url, "reply"]
+ [p, lister pubkey, relay url]
+```
+
+**Offer (direct message kind 4)**
+
+```
+content:
+ I've made an offer on your listing:
+ nevent-listing-event-id
+ method: in-person // chosen method from listing's `payment` options
+tags:
+ [e, currency pair channel kind 0 event id, relay url]
+ [e, listing event id, relay url]
+ [e, reply kind 42 event id, relay url]
+ [p, recipient pubkey] // NIP-04 requires this
+```
+
+When a reply kind 42 is received on a listing, it is marked as "proposed" in the UI.
+
+To accept an offer, the lister must submit a reply to their own listing and reply to the offerer's direct message.
+
+**Accept (reply kind 42)**
+
+```
+content: "accepted"
+tags:
+ [e, currency pair channel kind 0 event id, relay url, "root"]
+ [e, listing event id, relay url, "reply"]
+ [e, offer event id, relay url, "accepted"]
+ [p, offerer pubkey, relay url]
+```
+
+**Accept (direct message kind 4)**
+
+```
+content:
+ I've accepted your offer:
+ nevent-listing-event-id
+ method: in-person // confirm chosen method
+ details: [content detailing where to meet, including specific place and time]
+tags:
+ [e, currency pair channel kind 0 event id, relay url]
+ [e, listing event id, relay url]
+ [e, reply kind 42 event id, relay url]
+ [p, recipient pubkey] // NIP-04 requires this
+```
+
+The DMs are not formatted as JSON so they can be more human-readable in other clients.
+
+## Privacy
+
+To make trading more private, we can use PabloF7z's idea:
+
+1. Generate a new keypair and encrypted-DM it to yourself.
+2. Use this keypair to create a listing OR create an offer.
+3. The reputation of your listing will be unknown or zero.
+4. In your encrypted DM to the lister/offerer you can reveal your actual pubkey. Then they can verify your real reputation independently.
+
+This keeps your identity out of the order book but still lets your counterparty verify you.
+
+## Reputation 
+
+(tbd: this needs work)
+
+See https://github.com/nostr-protocol/nips/pull/46#issuecomment-1528483066
+
+A reputation event is a kind 32 event in this form:
+
+```
+content: any comment or nothing
+tags:
+ ["rating", "trade", "+" or "-"]
+ ["nonce", nonce value, proof-of-work target]
+```
+
+The amount of NIP-13 proof-of-work is the **value of the reputation assignment**. The value is represented by the proof-of-work target and validated by cross-checking with the event ID's number of leading zeroes.
+
+The reputation of a listing is derived from NIP-32 proof-of-work `trade` assignments on the pubkey.
+
+Possible scoring methods:
+
+- Using PoW as a signed integer, average all PoW. This creates a vector where positive is good and negative is bad, but the amount is somewhat arbitrary.
+- Sum positive PoW and divide by the sum of all PoW (unsigned integer). This creates a % percent rating of good feedback. This may not properly reflect the weight of higher individual PoW ratings as PoW work increases exponentially per unit increase.
+
+## Resources
+
+NIPs:
+
+- NIP-12 Generic Tag Queries
+- NIP-28 Channels
+- NIP-32 Reputation
+
+Interesting tags used:
+
+- `r` - reference
+- `c` - currency pair (nonstandard)
+- `g` - geohash
+
+
+## Web UX
+
+wip
+
+disregard if unhelpful
+
+1. **SignUp** (`SignUp`)
+   - Connects to: `SelectChannel`
+   
+2. **SelectChannel** (`SelectChannel`)
+   - Connects to: `BrowseOffers`
+   - Includes: Filter offers by currency and payment method
+
+3. **BrowseOffers** (`BrowseOffers`)
+   - Connects to: `PostBuyOffer`, `PostSellOffer`, `AcceptedOrders`
+   - Includes: Offers list with reputation, filtering options
+
+4. **PostBuyOffer** (`PostBuyOffer`)
+   - Connects to: `BrowseOffers`
+   - Includes: Buy offer form, suggested exchange rate
+
+5. **PostSellOffer** (`PostSellOffer`)
+   - Connects to: `BrowseOffers`
+   - Includes: Sell offer form, suggested exchange rate
+
+6. **AcceptedOrders** (`AcceptedOrders`)
+   - Connects to: `BrowseOffers`
+   - Includes: List of accepted orders, chat functionality, escrow service integration (in future versions), reject/finalize order options with rating input
