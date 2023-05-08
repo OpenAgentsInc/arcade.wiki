@@ -285,24 +285,26 @@ This keeps your identity out of the order book but still lets your counterparty 
 
 See https://github.com/nostr-protocol/nips/pull/46#issuecomment-1528483066
 
-A reputation event is a kind 32 event in this form:
+A reputation event is a NIP33, kind 33344 event in this form:
 
 ```
-content: any comment or nothing
+kind: 33344
 tags:
- ["rating", "trade", "+" or "-"]
- ["nonce", nonce value, proof-of-work target]
+ [["d", "arctrade-<pubkey>"]]
+content:
+ {"score": <number between 0 and 1>}
+```
+Use the supported_nips field to learn if the relay supports NIP33.  We will use NIP33 for app-specific settings as well.
+
+
+Scoring method:
+```
+reputation(ent) = sum(1/(distance(self, rater)**2) * score(rater, ent)) * sum(distance(self, rater)))
 ```
 
-The amount of NIP-13 proof-of-work is the **value of the reputation assignment**. The value is represented by the proof-of-work target and validated by cross-checking with the event ID's number of leading zeroes.
+This requires that we maintain a download of the social graph.   But I see no good way of building a social app without that.   Will write up what that means in detail
 
-The reputation of a listing is derived from NIP-32 proof-of-work `trade` assignments on the pubkey.
-
-Possible scoring methods:
-
-- Using PoW as a signed integer, average all PoW. This creates a vector where positive is good and negative is bad, but the amount is somewhat arbitrary.
-- Sum positive PoW and divide by the sum of all PoW (unsigned integer). This creates a % percent rating of good feedback. This may not properly reflect the weight of higher individual PoW ratings as PoW work increases exponentially per unit increase.
-
+- 
 ## Resources
 
 NIPs:
