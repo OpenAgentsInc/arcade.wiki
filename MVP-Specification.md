@@ -14,7 +14,6 @@ It is a Nostr client which implements:
 - [NIP-28](https://github.com/nostr-protocol/nips/blob/master/28.md) - Public chat channels
 - [NIP-04](https://github.com/nostr-protocol/nips/blob/master/04.md) - Encrypted direct messages
 - [NIP-57](https://github.com/nostr-protocol/nips/blob/master/57.md) - Lightning zaps
-- [NIP-47](https://github.com/nostr-protocol/nips/pull/406) - Nostr Wallet Connect
 - [NIP-06](https://github.com/nostr-protocol/nips/blob/master/06.md) - Authentication
 - [NIP-19](https://github.com/nostr-protocol/nips/blob/master/19.md) - Login keys via `nsec`
 - [NIP-33](https://github.com/nostr-protocol/nips/blob/master/33.md) - Parameterized replaceable events
