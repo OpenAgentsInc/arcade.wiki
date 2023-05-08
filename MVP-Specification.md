@@ -29,7 +29,7 @@ It is a Nostr client which implements:
 
 ## Wireframes
 
-Source of truth (wip) is [this Figma](https://www.figma.com/file/ECKpQrD5OGTlLIJfyWJU94/Arcade-Commerce-MVP?type=design&node-id=0-1&t=AUHmN5cgrFTKIi8h-0).
+Source of truth (wip) is [this Figma](https://www.figma.com/file/ECKpQrD5OGTlLIJfyWJU94/Arcade-Commerce-MVP?type=design&node-id=0%3A1&t=UgwFwxp0o7SjfRyA-1).
 
 Not final; use as inspiration. Ignore 'pinned' for now
 
