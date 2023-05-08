@@ -13,7 +13,7 @@ Implementation
 --------------
 Application settings can be serialized as a NIP-33 event with a "d" tag containing a unique-key for that application that is shipped with the application.   Applications are encouraged to create a d-tag with the following format:
 
- - <appname>-<uuid>-<version>
+ - `<appname>-<uuid>-<version>`
 
 Where appname is a well known name for the app, a uuid is a random 16-byte hex string, and a version is a monotonically increasing version number.
 
