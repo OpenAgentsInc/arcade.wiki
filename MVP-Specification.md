@@ -4,8 +4,8 @@ Here we specify our minimum viable product (MVP).
 
 The Arcade MVP is a mobile app (Android & iOS) enabling users to:
 - Create, join, leave, & share chat channels
-- Send encrypted direct messages=
-- Post trades and view current order book using NIP-33 following the [Arcade Trading Spec](https://github.com/ArcadeLabsInc/arcade/wiki/Arcade-Trading-Spec).
+- Send encrypted direct messages
+- View orderbook and post trades the [Arcade Trading Spec](https://github.com/ArcadeLabsInc/arcade/wiki/Arcade-Trading-Spec).
 
 ## Nostr integration
 
