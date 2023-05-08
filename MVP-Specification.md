@@ -6,7 +6,7 @@ The Arcade MVP is a mobile app (Android & iOS) enabling users to:
 - Create, join, leave, & share chat channels
 - Send encrypted direct messages
 - Send and receive Lightning tips 
-- Post trades and view current order book using NIP-33 following the [ArcTrade-Spec](ArcTrade-Spec)
+- Post trades and view current order book using NIP-33 following the [Arcade Trading Spec](Arcade Trading Spec)
 
 ## Nostr integration
 
