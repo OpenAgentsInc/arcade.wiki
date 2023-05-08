@@ -18,7 +18,7 @@ It is a Nostr client which implements:
 - [NIP-19](https://github.com/nostr-protocol/nips/blob/master/19.md) - Login keys via `nsec`
 
 ## Tech stack
-- React, TypeScript, NextJS
+- React Native via Expo
 - No backend except Nostr relays/L2s
 - State: Zustand or Jotai
 
