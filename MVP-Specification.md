@@ -6,6 +6,7 @@ The Arcade MVP is a mobile app (Android & iOS) enabling users to:
 - Create, join, leave, & share chat channels
 - Send encrypted direct messages
 - Send and receive Lightning tips 
+- Post trades and view current order book using NIP-33 following the [ArcTrade-Spec](ArcTrade-Spec)
 
 ## Nostr integration
 
@@ -21,7 +22,7 @@ It is a Nostr client which implements:
 ## Tech stack
 - React Native via Expo
 - No backend except Nostr relays/L2s
-- State: Zustand or Jotai
+- State: Zustand
 
 ## Post-MVP Buildout
 - [NIP-15](https://github.com/nostr-protocol/nips/blob/master/15.md) - Marketplaces
