@@ -3,9 +3,9 @@ Here we specify our minimum viable product (MVP).
 ## Summary
 
 The Arcade MVP is a mobile app (Android & iOS) enabling users to:
+- View orderbook and post trades via the [Arcade Trading Spec](https://github.com/ArcadeLabsInc/arcade/wiki/Arcade-Trading-Spec)
 - Create, join, leave, & share chat channels
 - Send encrypted direct messages
-- View orderbook and post trades via the [Arcade Trading Spec](https://github.com/ArcadeLabsInc/arcade/wiki/Arcade-Trading-Spec)
 
 ## Nostr integration
 
