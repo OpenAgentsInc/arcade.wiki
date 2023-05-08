@@ -27,7 +27,7 @@ Example event contents:
 "auto-clear": true,
 "authorizations" : {
    "encrypted": true,
-   "value": "<encryptedMessage + '?iv=' + ivBase64>"
+   "value": "<b64EncryptedMessage + '?iv=' + ivBase64>"
 }
 ```
 
