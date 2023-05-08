@@ -2,7 +2,7 @@ Here we specify our minimum viable product (MVP).
 
 ## Summary
 
-The Arcade MVP is a web app enabling users to:
+The Arcade MVP is an Android & iOS mobile app enabling users to:
 - Create, join, leave, & share chat channels
 - Send encrypted direct messages
 - Send and receive Lightning tips 
