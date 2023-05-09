@@ -45,47 +45,7 @@ It is a Nostr client which implements:
   - **MyOrdersScreen**: BackButton, "My Orders" Header, List of orders that when clicked open the Chat with individuals in active orders
 - DiscoverButton
   - **DiscoverScreen**: "Discover" Header; List of DiscoveryWidgets; LocalRadar; Channel Search; Listings
-
-## ListingsScreen
-- Location Drop-Down with Saved Location
-- Currency Drop-Down with Save Currency
-- Search Field
-- CreateButton (A "+" at the bottom center of the screen)
-
-## CreateScreen
-- Buy/Sell Toggle
-- Floating/Fixed Toggle
-- Select Menu 1
-- Select Menu 2
-- Applicable Rate Displayed
-- Fixed/Range Amount Toggle
-- Amount Input Field
-- Currency Dropdown Menu
-- Payment Type Dropdown
-- Payment Method Dropdown
-- Hours Info
-- 24 Hour Access Toggle
-- Workdays Only Toggle
-- Location Dropdown
-- Payment Window
-- BTC Confirmations Dropdown
-- Listing Description Subheader
-- Title Input Field
-- Description Input Field
-- Create Listing Button
-
-## FilterButton
-- **ListingFilterScreen**: Currency; Amount; Payment Type; Payment Method; "Find Offers" Button
-
-## Manage Orders
-- List of Orders
-- Filter by Status Buttons
-- Custom Buyers Message
-- Fulfillment
-  - _(Someone who has completed a trade on another platform should fill this UX)_
-
-## Channels
-- ChannelBubbleList (Invited through message, QR, or link. Displayed as Bubbles)
+-- ChannelBubbleList (Invited through message, QR, or link. Displayed as Bubbles)
   - Click on Bubble to open a ChannelBar
     - Banner
     - Name of Guild/Channel
@@ -133,6 +93,51 @@ It is a Nostr client which implements:
   - Emoji Button
 - CreateChannelBubble
   - Guild/Channel Creation System (Like Discord’s "Servers")
+## ListingsScreen
+- Location Drop-Down with Saved Location
+- Currency Drop-Down with Save Currency
+- Search Field
+- CreateButton (A "+" at the bottom center of the screen)
+- FilterButton
+
+### CreateListingScreen
+- Buy/Sell Toggle
+- Floating/Fixed Toggle
+- Select Menu 1
+- Select Menu 2
+- Applicable Rate Displayed
+- Fixed/Range Amount Toggle
+- Amount Input Field
+- Currency Dropdown Menu
+- Payment Type Dropdown
+- Payment Method Dropdown
+- Hours Info
+- 24 Hour Access Toggle
+- Workdays Only Toggle
+- Location Dropdown
+- Payment Window
+- BTC Confirmations Dropdown
+- Listing Description Subheader
+- Title Input Field
+- Description Input Field
+- CreateListingButton
+
+### FilterListingScreen
+- Currency Dropdown
+- Amount Field
+- Payment Type Dropdown
+- Payment Method Dropdown
+- FindOffersButton
+
+## Manage Orders
+- List of Orders
+- Filter by Status Buttons
+- Custom Buyers Message
+- Fulfillment
+  - _(Someone who has completed a trade on another platform should fill this UX)_
+
+## Channels
+
 
 ## NavigationBar
 - HomePage
