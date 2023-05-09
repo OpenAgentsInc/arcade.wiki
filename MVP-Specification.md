@@ -28,13 +28,146 @@ It is a Nostr client which implements:
 - Allow multiple logins/identities
 
 ## Navigation & Screens
-- Home - house icon - 
-  - list of messages - with channels on the left side - if ur not in any channels yo udont see anything there - plus sign you can make one - discover is where youd find channels
-- World feed based on who you follow (feels like FB instagram twitter feeds) - cards of text or image
-- Middle is create - plus icon
-- Notifications like twitter (?)
-- Profile
-- Sidebar menus
+# Arcade Screens
+
+## Onboarding UX
+- SplashScreen
+- HomeScreen
+- CreateAccountScreen
+- Desired Topics
+- LoginScreen
+- ForgotPasswordScreen
+
+## HomePageScreen
+- SideBar
+- MessagesButton
+  - **MessagesScreen**: "Message" Header; NewMessageButton; SearchMessagesField; MyOrdersButton; ChatList (click to open chat, hold to edit Chatlist by removing chats)
+  - **MyOrdersScreen**: BackButton, "My Orders" Header, List of orders that when clicked open the Chat with individuals in active orders
+
+## Discover
+- DiscoverButton
+  - **DiscoverScreen**: "Discover" Header; List of DiscoveryWidgets; LocalRadar; Channel Search; Listings
+
+## ListingsScreen
+- Location Drop-Down with Saved Location
+- Currency Drop-Down with Save Currency
+- Search Field
+- CreateButton (A "+" at the bottom center of the screen)
+
+## CreateScreen
+- Buy/Sell Toggle
+- Floating/Fixed Toggle
+- Select Menu 1
+- Select Menu 2
+- Applicable Rate Displayed
+- Fixed/Range Amount Toggle
+- Amount Input Field
+- Currency Dropdown Menu
+- Payment Type Dropdown
+- Payment Method Dropdown
+- Hours Info
+- 24 Hour Access Toggle
+- Workdays Only Toggle
+- Location Dropdown
+- Payment Window
+- BTC Confirmations Dropdown
+- Listing Description Subheader
+- Title Input Field
+- Description Input Field
+- Create Listing Button
+
+## FilterButton
+- **ListingFilterScreen**: Currency; Amount; Payment Type; Payment Method; "Find Offers" Button
+
+## Manage Orders
+- List of Orders
+- Filter by Status Buttons
+- Custom Buyers Message
+- Fulfillment
+  - _(Someone who has completed a trade on another platform should fill this UX)_
+
+## Channels
+- ChannelBubbleList (Invited through message, QR, or link. Displayed as Bubbles)
+  - Click on Bubble to open a ChannelBar
+    - Banner
+    - Name of Guild/Channel
+    - Three Dots Button (Opens opens a menu from the button up to ⅔ of the screen)
+    - Invite Button
+    - Notification Settings Button
+    - Mark as Read
+    - Leave Server
+    - AllowMessageRequests Toggle
+    - AllowDMs Toggle
+    - Invite Button
+- ThreadList
+  - Click on thread to open live chat
+  - Back Button to ThreadList
+  - Name of Thread
+  - Search Field
+  - Active Users Button (Opens side bar on the right side of the screen)
+    - Name of Thread
+    - Description on thread
+    - Pinned Button
+    - Notification Button
+    - Mute Options
+    - Notification Settings
+    - Channel Settings
+    - Admin List
+    - Moderator List
+    - Online List
+
+## Live Chat Feed
+- "+" Button (Opens opens a menu from the button up to 1/3 of the screen)
+  - "X" Button to close menu
+  - Zap Button
+  - Input Field
+  - Emoji Button
+  - Commands Button
+  - Card grows vertically to show a few commands one can scroll through (/advice, /offer, /request)
+  - Keyboard
+  - Camera Button
+  - Images from phone to post
+  - Zaps Button
+  - Zap Community
+  - Zap Community Member
+  - Zap for a Membership
+  - Input Field
+  - Emoji Button
+- CreateChannelBubble
+  - Guild/Channel Creation System (Like Discord’s "Servers")
+
+## NavigationBar
+- HomePage
+  - Feed
+  - "Arcade" Header
+  - Make a Post Button
+  - Search Button
+  - Card Feed of recommended, following, and chosen amount of ads the user is paid to see
+- Create
+- Notifications
+- Active Orders
+
+## Profile
+- Name as Header
+- Dropdown of accounts
+- Make a Post Button
+- Sandwich Button (Opens a menu from the button up to ⅔ of the screen)
+  - Settings & Privacy
+  - Payments & Zaps
+  - Relays
+  - Your Activity
+  - Saved
+  - Orders
+  - Help / Report
+  - Emails
+- Banner
+- Image
+- Stats (Reputation, Guilds, Badges)
+- Edit Description Button
+- Name, Website, Timezone, About
+- Share Profile Button
+- Stories Slider
+- Tabs to view Image Content or Text Content
 
 ## Wireframes
 
