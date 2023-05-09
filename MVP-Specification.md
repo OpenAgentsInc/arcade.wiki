@@ -38,7 +38,14 @@ It is a Nostr client which implements:
 - LoginScreen
 - ForgotPasswordScreen
 
-## HomePageScreen
+## NavigationBar
+- **HomePageButton**
+- **WorldFeedButton**
+- **CreatePostButton**
+- **MyOrdersButton**
+- **Profile**
+
+## HomePage Outline
 - SideBar
 - MessagesButton
   - **MessagesScreen**:
@@ -55,10 +62,45 @@ It is a Nostr client which implements:
 - DiscoverButton
   - **DiscoverScreen**: 
      - "Discover" Header
-     - List of DiscoveryWidgets
-     - LocalRadar
-     - Channel Search
-     - Listings
+     - List of Discovery Widgets
+     - LocalRadarButton
+     - ChannelSearchButton
+     - ListingsButton
+       - **ListingsScreen**
+         - Listings Header
+         - Location Drop-Down with Saved Location
+         - Currency Drop-Down with Save Currency
+         - Search Field
+         - FilterButton
+            - **FilterListingScreen**:
+              - Currency Dropdown
+              - Amount Field
+              - Payment Type Dropdown
+              - Payment Method Dropdown
+              - FindOffersButton
+         - CreateButton (A "+" at the bottom center of the screen)
+            - **CreateListingScreen**
+               - Buy/Sell Toggle
+               - Floating/Fixed Toggle
+               - Select Menu 1
+               - Select Menu 2
+               - Applicable Rate Displayed
+               - Fixed/Range Amount Toggle
+               - Amount Input Field
+               - Currency Dropdown Menu
+               - Payment Type Dropdown
+               - Payment Method Dropdown
+               - Hours Info
+               - 24 Hour Access Toggle
+               - Workdays Only Toggle
+               - Location Dropdown
+               - Payment Window
+               - BTC Confirmations Dropdown
+               - Listing Description Subheader
+               - Title Input Field
+               - Description Input Field
+               - CreateListingButton
+
 - ChannelBubbleList
   - **ChannelBarSideScreen**:
     - Banner
@@ -78,16 +120,16 @@ It is a Nostr client which implements:
        - Name of Thread
        - Search Field
        - Active Users Button (Opens side bar on the right side of the screen)
-        -**ActiveUsersSideBar**:
-         - Name of Thread
-         - Description of thread
-         - PinnedButton
-         - NotificationButton with Mute Options
-         - SettingsButton
-         - Channel Settings
-         - Admin List
-         - Moderator List
-         - Online List
+         - **ActiveUsersSideBar**:
+          - Name of Thread
+           - Description of thread
+           - PinnedButton
+           - NotificationButton with Mute Options
+           - SettingsButton
+           - Channel Settings
+           - Admin List
+           - Moderator List
+           - Online List
     - Live Chat Feed
     - "+" PlusButton (Opens opens a menu from the button up to 1/3 of the screen)
       - **PlusButtonScreen**:
@@ -111,84 +153,74 @@ It is a Nostr client which implements:
 
 - CreateChannelBubble
       - Guild/ChannelCreationScreen (Like Discord’s "Servers")
-## ListingsScreen
-- Location Drop-Down with Saved Location
-- Currency Drop-Down with Save Currency
-- Search Field
-- CreateButton (A "+" at the bottom center of the screen)
-- FilterButton
-
-### CreateListingScreen
-- Buy/Sell Toggle
-- Floating/Fixed Toggle
-- Select Menu 1
-- Select Menu 2
-- Applicable Rate Displayed
-- Fixed/Range Amount Toggle
-- Amount Input Field
-- Currency Dropdown Menu
-- Payment Type Dropdown
-- Payment Method Dropdown
-- Hours Info
-- 24 Hour Access Toggle
-- Workdays Only Toggle
-- Location Dropdown
-- Payment Window
-- BTC Confirmations Dropdown
-- Listing Description Subheader
-- Title Input Field
-- Description Input Field
-- CreateListingButton
-
-### FilterListingScreen
-- Currency Dropdown
-- Amount Field
-- Payment Type Dropdown
-- Payment Method Dropdown
-- FindOffersButton
-
-## Manage Orders
-- List of Orders
-- Filter by Status Buttons
-- Custom Buyers Message
-- Fulfillment
-  - _(Someone who has completed a trade on another platform should fill this UX)_
-
-## Channels
 
 
-## NavigationBar
-- HomePage
-  - Feed
-  - "Arcade" Header
-  - Make a Post Button
-  - Search Button
-  - Card Feed of recommended, following, and chosen amount of ads the user is paid to see
-- Create
-- Notifications
-- Active Orders
 
-## Profile
-- Name as Header
-- Dropdown of accounts
-- Make a Post Button
-- Sandwich Button (Opens a menu from the button up to ⅔ of the screen)
-  - Settings & Privacy
-  - Payments & Zaps
-  - Relays
-  - Your Activity
-  - Saved
-  - Orders
-  - Help / Report
-  - Emails
-- Banner
-- Image
-- Stats (Reputation, Guilds, Badges)
-- Edit Description Button
-- Name, Website, Timezone, About
-- Share Profile Button
-- Stories Slider
-- Tabs to view Image Content or Text Content
+
+
+## WorldFeed Outline
+ - **WorldFeedScreen** :
+   - "Arcade" Header
+   - Create a Post Button
+     - **CreatePostScreen**:
+   - Search Button
+     - **SearchFeedScreen**:
+   - Card Feed of recommended, following, and chosen amount of ads the user is paid to see
+
+
+## CreatePost Outline
+
+
+-
+
+
+## MyOrders Outline
+ - **MyOrdersScreen**: 
+   - Orders Header
+   - List of Orders
+   - Filter Button
+     - **MyOrdersFilterScreen**:
+        - Status Buttons
+   - Custom Buyers Message Field
+   - **Fulfillment UX**
+     - (Someone who has completed a trade on another platform should fill this UX)_
+
+
+## Profile Outline
+  - **ProfileScreen**
+    - Account Name as Header (Is also a Dropdown of accounts)
+    - Make a Post Button
+    - Sandwich Button (Opens a menu from the button up to ⅔ of the screen)
+      - **ProfileSandwichScreen**
+        - Settings & Privacy Button
+          - **Settings&PrivacyScreen**
+        - Payments & Zaps Button
+          - **Payments&ZapsScreen**
+        - Relays Button
+          - **RelaysScreen**
+        - Your Activity Button
+          - **YourActivityScreen**
+        - Saved Button
+          - **SavedScreen**
+        - Orders Button
+          - **OrderSettingsScreen**
+        - Help / Report Button
+          - **Help / Report Screen**
+        - Emails Button
+          - **EmailsScreen**
+   - Banner
+   - Profile Image
+   - Stats (Reputation, Guilds, Badges)
+   - Edit Description Button
+   - Display Name, Website, Timezone, About
+   - Share Profile Button
+   - Stories Slider
+   - Tabs to view Image Content or Text Content
+
+
+
+
+
 
 ## Wireframes
 
