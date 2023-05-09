@@ -43,8 +43,6 @@ It is a Nostr client which implements:
 - MessagesButton
   - **MessagesScreen**: "Message" Header; NewMessageButton; SearchMessagesField; MyOrdersButton; ChatList (click to open chat, hold to edit Chatlist by removing chats)
   - **MyOrdersScreen**: BackButton, "My Orders" Header, List of orders that when clicked open the Chat with individuals in active orders
-
-## Discover
 - DiscoverButton
   - **DiscoverScreen**: "Discover" Header; List of DiscoveryWidgets; LocalRadar; Channel Search; Listings
 
