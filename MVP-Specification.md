@@ -61,7 +61,7 @@ It is a Nostr client which implements:
 - DiscoverButton
   - **DiscoverScreen**: 
      - "Discover" Header
-     - List of Discovery Widgets
+     - (NOT MVP) (+) Button for Editing DiscoverScreen by adding/removing buttons (Events Button, Twitter-Feed Button, Live-Streams Button...)
      - LocalRadarButton
      - ChannelSearchButton
      - ListingsButton
