@@ -1,6 +1,6 @@
-# ArcTrade - Lightweight Nostr Trading Protocol
+## ArcTrade, a lightweight Nostr trading protocol
 
-This specification describes ArcTrade, a decentralized protocol for buying and selling Bitcoin using Nostr. We use Nostr to facilitate seamless transactions between users without hosting orderbooks, wallets, or directly mediating trades.
+This specification describes ArcTrade, a simple protocol for trading on Nostr with an initial focus on buying and selling Bitcoin. We use Nostr to facilitate seamless transactions between users without hosting orderbooks, wallets, or directly mediating trades.
 
 Initially focused on Bitcoin trading, the platform will enable users to select channels based on their currency interests, post buy/sell offers, and engage in secure, reputation-based trading with other users. Privacy and reputation management features ensure that users maintain their desired level of anonymity while establishing trust within the trading community. ArcTrade will serve as a foundation for developing an expansive, decentralized marketplace for various products, services, and digital assets.
 
