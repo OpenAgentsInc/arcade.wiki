@@ -27,8 +27,7 @@ It is a Nostr client which implements:
 - [NIP-32](https://github.com/nostr-protocol/nips/pull/46) - Reputation
 - Allow multiple logins/identities
 
-## Navigation & Screens
-# Arcade Screens
+# Navigation & Screens
 
 ## Onboarding UX
 - SplashScreen
@@ -43,9 +42,9 @@ It is a Nostr client which implements:
 - **WorldFeedButton**
 - **CreatePostButton**
 - **MyOrdersButton**
-- **Profile**
+- **ProfileButton**
 
-## HomePage Outline
+### HomePage Outline
 - SideBar
 - MessagesButton
   - **MessagesScreen**:
@@ -130,16 +129,16 @@ It is a Nostr client which implements:
            - Admin List
            - Moderator List
            - Online List
-    - Live Chat Feed
-    - "+" PlusButton (Opens opens a menu from the button up to 1/3 of the screen)
-      - **PlusButtonScreen**:
-        - "X" Button to close menu
-        - Zap Button
-        - Input Field
-        - Emoji Button
-        - Commands Button
-          - **CommandScreen**:
-            - The card grows vertically to show a few commands one can scroll through (/advice, /offer, /request)
+       - Live Chat Feed
+       - "+" PlusButton (Opens opens a menu from the button up to 1/3 of the screen)
+        - **PlusButtonScreen**:
+          - "X" Button to close menu
+          - Zap Button
+          - Input Field
+          - Emoji Button
+          - Commands Button
+            - **CommandScreen**:
+              - The card grows vertically to show a few commands one can scroll through (/advice, /offer, /request)
     - Keyboard
     - Camera Button
     - Images from phone to post
@@ -158,7 +157,7 @@ It is a Nostr client which implements:
 
 
 
-## WorldFeed Outline
+### WorldFeed Outline
  - **WorldFeedScreen** :
    - "Arcade" Header
    - Create a Post Button
@@ -168,13 +167,13 @@ It is a Nostr client which implements:
    - Card Feed of recommended, following, and chosen amount of ads the user is paid to see
 
 
-## CreatePost Outline
+### CreatePost Outline
 
 
 -
 
 
-## MyOrders Outline
+### MyOrders Outline
  - **MyOrdersScreen**: 
    - Orders Header
    - List of Orders
@@ -186,7 +185,7 @@ It is a Nostr client which implements:
      - (Someone who has completed a trade on another platform should fill this UX)_
 
 
-## Profile Outline
+### Profile Outline
   - **ProfileScreen**
     - Account Name as Header (Is also a Dropdown of accounts)
     - Make a Post Button
