@@ -1,8 +1,8 @@
-# Buy/Sell Bitcoin Using Nostr
+# ArcTrade - Lightweight Nostr Trading Protocol
 
-This specification describes ArcTrade a decentralized platform for buying and selling Bitcoin using Nostr. The platform aims to provide a secure, user-friendly, and censorship-resistant solution for peer-to-peer Bitcoin trading following the closures of popular platforms like Paxful and LocalBitcoins. By using Nostr, the platform facilitates seamless transactions between users without hosting orderbooks, wallets, or directly mediating trades.
+This specification describes ArcTrade, a decentralized protocol for buying and selling Bitcoin using Nostr. We use Nostr to facilitate seamless transactions between users without hosting orderbooks, wallets, or directly mediating trades.
 
-Initially focused on Bitcoin trading, the platform will enable users to select channels based on their currency interests, post buy/sell offers, and engage in secure, reputation-based trading with other users. Additionally, privacy and reputation management features ensure that users maintain their desired level of anonymity while establishing trust within the trading community. ArcTrade will serve as a foundation for developing an expansive, decentralized marketplace for various products, services, and digital assets.
+Initially focused on Bitcoin trading, the platform will enable users to select channels based on their currency interests, post buy/sell offers, and engage in secure, reputation-based trading with other users. Privacy and reputation management features ensure that users maintain their desired level of anonymity while establishing trust within the trading community. ArcTrade will serve as a foundation for developing an expansive, decentralized marketplace for various products, services, and digital assets.
 
 ### Basic UX
 
