@@ -32,8 +32,9 @@ It is a Nostr client which implements:
   - list of messages - with channels on the left side - if ur not in any channels yo udont see anything there - plus sign you can make one - discover is where youd find channels
 - World feed based on who you follow (feels like FB instagram twitter feeds) - cards of text or image
 - Middle is create - plus icon
-- Notifications like twitter (?) - 
+- Notifications like twitter (?)
 - Profile
+- Sidebar menus
 
 ## Wireframes
 
