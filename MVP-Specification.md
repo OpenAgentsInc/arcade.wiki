@@ -41,12 +41,19 @@ It is a Nostr client which implements:
 ## HomePageScreen
 - SideBar
 - MessagesButton
-  - **MessagesScreen**: "Message" Header; NewMessageButton; SearchMessagesField; MyOrdersButton; ChatList (click to open chat, hold to edit Chatlist by removing chats)
-  - **MyOrdersScreen**: BackButton, "My Orders" Header, List of orders that when clicked open the Chat with individuals in active orders
+  - **MessagesScreen**:
+    - "Message" Header
+    - NewMessageButton
+    - SearchMessagesField
+    - MyOrdersButton
+      - **MyOrdersScreen**: BackButton, "My Orders" Header, List of orders that when clicked open the Chat with individuals in active orders
+    - ChatList (click to open chat, hold to edit Chatlist by removing chats)
+    
 - DiscoverButton
   - **DiscoverScreen**: "Discover" Header; List of DiscoveryWidgets; LocalRadar; Channel Search; Listings
--- ChannelBubbleList (Invited through message, QR, or link. Displayed as Bubbles)
-  - Click on Bubble to open a ChannelBar
+-ChannelBubbleList
+  - Click on Bubble to open a 
+  - **ChannelBarSideScreen**:
     - Banner
     - Name of Guild/Channel
     - Three Dots Button (Opens opens a menu from the button up to ⅔ of the screen)
