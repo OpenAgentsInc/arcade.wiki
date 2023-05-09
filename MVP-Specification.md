@@ -27,6 +27,14 @@ It is a Nostr client which implements:
 - [NIP-32](https://github.com/nostr-protocol/nips/pull/46) - Reputation
 - Allow multiple logins/identities
 
+## Navigation & Screens
+- Home - house icon - 
+  - list of messages - with channels on the left side - if ur not in any channels yo udont see anything there - plus sign you can make one - discover is where youd find channels
+- World feed based on who you follow (feels like FB instagram twitter feeds) - cards of text or image
+- Middle is create - plus icon
+- Notifications like twitter (?) - 
+- Profile
+
 ## Wireframes
 
 Source of truth (wip) is [this Figma](https://www.figma.com/file/ECKpQrD5OGTlLIJfyWJU94/Arcade-Commerce-MVP?type=design&node-id=0%3A1&t=UgwFwxp0o7SjfRyA-1).
