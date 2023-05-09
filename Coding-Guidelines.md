@@ -71,10 +71,9 @@ Opening files, using API's:
 Typescript
 ----------
 
- -   Start new projects with Typescript
- -   Use maps, not objects
- -   Use hooks
- -   React: Minimize state rerendering
+ - Start new projects with Typescript
+ - Use maps, not objects
+ - Minimize state rerendering using mobx (or whatever tool, redux, etc)
  - No default exports
  - No require cycles
  - No relative imports unless necessary to avoid require cycles or if in same folder
