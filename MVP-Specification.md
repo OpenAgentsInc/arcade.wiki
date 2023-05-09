@@ -30,12 +30,11 @@ It is a Nostr client which implements:
 # Navigation & Screens
 
 ## Onboarding UX
-- SplashScreen
+- Splash image
 - HomeScreen
+- LoginScreen
 - CreateAccountScreen
 - Desired Topics
-- LoginScreen
-- ForgotPasswordScreen
 
 ## NavigationBar
 - HomePageButton
