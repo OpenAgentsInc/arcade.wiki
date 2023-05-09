@@ -46,60 +46,71 @@ It is a Nostr client which implements:
     - NewMessageButton
     - SearchMessagesField
     - MyOrdersButton
-      - **MyOrdersScreen**: BackButton, "My Orders" Header, List of orders that when clicked open the Chat with individuals in active orders
+      - **MyOrdersScreen**: 
+        - BackButton
+        -"My Orders" Header
+         -List of orders that when clicked open the Chat with individuals in active orders.
     - ChatList (click to open chat, hold to edit Chatlist by removing chats)
     
 - DiscoverButton
-  - **DiscoverScreen**: "Discover" Header; List of DiscoveryWidgets; LocalRadar; Channel Search; Listings
--ChannelBubbleList
-  - Click on Bubble to open a 
+  - **DiscoverScreen**: 
+     - "Discover" Header
+     - List of DiscoveryWidgets
+     - LocalRadar
+     - Channel Search
+     - Listings
+- ChannelBubbleList
   - **ChannelBarSideScreen**:
     - Banner
     - Name of Guild/Channel
     - Three Dots Button (Opens opens a menu from the button up to ⅔ of the screen)
+      - **ThreeDotsScreen**:
+         - Invite Button
+         - Notification Settings Button
+         - Mark as Read
+         - Leave Server
+         - AllowMessageRequests Toggle
+         - AllowDMs Toggle
     - Invite Button
-    - Notification Settings Button
-    - Mark as Read
-    - Leave Server
-    - AllowMessageRequests Toggle
-    - AllowDMs Toggle
-    - Invite Button
-- ThreadList
-  - Click on thread to open live chat
-  - Back Button to ThreadList
-  - Name of Thread
-  - Search Field
-  - Active Users Button (Opens side bar on the right side of the screen)
-    - Name of Thread
-    - Description on thread
-    - Pinned Button
-    - Notification Button
-    - Mute Options
-    - Notification Settings
-    - Channel Settings
-    - Admin List
-    - Moderator List
-    - Online List
+    - ThreadList
+    - **ThreadScreen**:
+       - Back Button to ChannelBarSideScreen
+       - Name of Thread
+       - Search Field
+       - Active Users Button (Opens side bar on the right side of the screen)
+        -**ActiveUsersSideBar**:
+         - Name of Thread
+         - Description of thread
+         - PinnedButton
+         - NotificationButton with Mute Options
+         - SettingsButton
+         - Channel Settings
+         - Admin List
+         - Moderator List
+         - Online List
+    - Live Chat Feed
+    - "+" PlusButton (Opens opens a menu from the button up to 1/3 of the screen)
+      - **PlusButtonScreen**:
+        - "X" Button to close menu
+        - Zap Button
+        - Input Field
+        - Emoji Button
+        - Commands Button
+          - **CommandScreen**:
+            - The card grows vertically to show a few commands one can scroll through (/advice, /offer, /request)
+    - Keyboard
+    - Camera Button
+    - Images from phone to post
+    - Zaps Button
+       - **Zaps Menu**: 
+         - Zap Community
+         - Zap Community Member
+         - Zap for a Membership
+    - Input Field
+    - Emoji Button
 
-## Live Chat Feed
-- "+" Button (Opens opens a menu from the button up to 1/3 of the screen)
-  - "X" Button to close menu
-  - Zap Button
-  - Input Field
-  - Emoji Button
-  - Commands Button
-  - Card grows vertically to show a few commands one can scroll through (/advice, /offer, /request)
-  - Keyboard
-  - Camera Button
-  - Images from phone to post
-  - Zaps Button
-  - Zap Community
-  - Zap Community Member
-  - Zap for a Membership
-  - Input Field
-  - Emoji Button
 - CreateChannelBubble
-  - Guild/Channel Creation System (Like Discord’s "Servers")
+      - Guild/ChannelCreationScreen (Like Discord’s "Servers")
 ## ListingsScreen
 - Location Drop-Down with Saved Location
 - Currency Drop-Down with Save Currency
