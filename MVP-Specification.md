@@ -38,11 +38,11 @@ It is a Nostr client which implements:
 - ForgotPasswordScreen
 
 ## NavigationBar
-- **HomePageButton**
-- **WorldFeedButton**
-- **CreatePostButton**
-- **MyOrdersButton**
-- **ProfileButton**
+- HomePageButton
+- WorldFeedButton
+- CreatePostButton
+- MyOrdersButton
+- ProfileButton
 
 ### HomePage Outline
 - SideBar
@@ -207,14 +207,14 @@ It is a Nostr client which implements:
           - **Help / Report Screen**
         - Emails Button
           - **EmailsScreen**
-   - Banner
-   - Profile Image
-   - Stats (Reputation, Guilds, Badges)
-   - Edit Description Button
-   - Display Name, Website, Timezone, About
-   - Share Profile Button
-   - Stories Slider
-   - Tabs to view Image Content or Text Content
+    - Banner
+    - Profile Image
+    - Stats (Reputation, Guilds, Badges)
+    - Edit Description Button
+    - Display Name, Website, Timezone, About
+    - Share Profile Button
+    - Stories Slider
+    - Tabs to view Image Content or Text Content
 
 
 
