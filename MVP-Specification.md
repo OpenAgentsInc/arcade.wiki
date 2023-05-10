@@ -17,9 +17,9 @@ It is a Nostr client which implements:
 - [NIP-33](https://github.com/nostr-protocol/nips/blob/master/33.md) - Parameterized replaceable events
 
 ## Tech stack
-- React Native via Expo
+- React Native via Expo and [Ignite](https://github.com/infinitered/ignite)
 - No backend except Nostr relays/L2s
-- State: Zustand
+- State: Mobx-State-Tree
 
 ## Post-MVP Buildout
 - [NIP-15](https://github.com/nostr-protocol/nips/blob/master/15.md) - Marketplaces
