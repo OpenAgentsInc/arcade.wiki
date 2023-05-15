@@ -35,13 +35,30 @@ ArcTrade represents the first stepping stone in developing an expansive, decentr
   - [NIP-46](https://github.com/nostr-protocol/nips/blob/master/46.md) Nostr Connect
 
 
-#### Select a channel
+#### Select a channel 
 
-- Client automatically connects to the META channel. This channel contain a LIST of channels where orders can be posted.
-- Channels are, initially, simply a list of currency pairs (USD/BTC).
-- User selects currencies they are interested in. Saved in-browser and also published as **metadata** on the user's profile.
-- User selects payment methods that are interested in
-- Feed of proposed sales and purchases are downloaded and aggregated from the channel for the currency of interest. Feed request is filtered by currency and payment method by the server as a "search" (attributes are added to messages so they can be filtered). Client must also filter.
+- Clients automatically connect to available NIP-28 channels on ArcTrade relays. These channels contain topic-based discussions for various currency trading pairs, e.g. #btc-usd.
+
+- Clients query relays to fetch a list of available channels along with channel metadata (name, about,  picture) as well as trade-related metadata (currency pair, payment methods, location tags).
+
+- User selects currency pairs they are interested in trading. Their preferences are cached locally and optionally published to their profile.
+
+- For each selected currency pair, the client subscribes to the corresponding channel to receive a feed of proposed buy and sell offers from other users. The relay filters this feed based on the user's stated currency pair and payment method preferences. 
+
+- Example NIP-28 channel metadata:
+
+```json
+{
+ "name": "BTC/USD",
+ "about": "Buy and sell orders for BTC/USD.",  
+ "picture": "https://example.com/btc-usd.png",
+ "currency_pair": "btc/usd", 
+ "payment_methods": ["paypal", "venmo", "cash"],
+ "locations": ["US", "GB"] 
+}
+```
+
+- Clients may choose to cache additional channel metadata to enable more advanced filtering and search.
 
 #### Post a "Sell Offer"
 
