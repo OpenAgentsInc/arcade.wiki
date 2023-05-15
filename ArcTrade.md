@@ -13,8 +13,18 @@ ArcTrade enables users to connect to topic-based channels, post buy/sell offers,
 - Reputation - Calculated based on transaction history and ratings from other users. Displayed next to offers to indicate counterparty risk.
 - Payments - Users arrange payments outside of the protocol once an offer is accepted. Many options are supported like on-chain, bank transfer, payment apps, and in-person.
 
+### How it Works
+1. Users select channels to join based on their trading interests
+2. Buyers and sellers post offers to the channel stipulating their terms
+3. Interested parties accept offers and arrange payment details privately
+4. Payments are made off-protocol according to the terms of the accepted offer
+5. Users leave ratings and reviews on completed trades to build reputation
 
+The ArcTrade protocol facilitates discovering counterparties, coordinating offers, and enabling trustless payments. By leveraging Nostr, the protocol enables a decentralized marketplace for trading digital and real-world assets.
 
+ArcTrade achieves secure and private trading through identity, encryption, and reputation systems. It tackles the challenges of counterparty risk and transacting anonymously by giving users control over their data and facilitating the building of trust through interactions and verifications. The open nature of the protocol allows for integrating various on-chain, off-chain, and layer 2 scaling solutions for payments.
+
+ArcTrade represents the first stepping stone in developing an expansive, decentralized marketplace for all types of exchange. The initial implementation focuses on over-the-counter style trading but can be built upon to include more advanced features like orderbooks, auctions, and arbitration.
 
 
 ### Basic UX
