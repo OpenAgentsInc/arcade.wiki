@@ -41,17 +41,6 @@ ArcTrade represents the first stepping stone in developing an expansive, decentr
 - User selects payment methods that are interested in
 - Feed of proposed sales and purchases are downloaded and aggregated from the channel for the currency of interest. Feed request is filtered by currency and payment method by the server as a "search" (attributes are added to messages so they can be filtered). Client must also filter.
 
-```mermaid
-graph TD
-    A[User] -->|Select currencies & payment methods| B(Discover Channels)
-    B --> C{Filter Offers}
-    C -->|Currency| D[Filter by Currency Pair]
-    C -->|Payment Method| E[Filter by Payment Method]
-    D -.-> F(Aggregate Filtered Offers)
-    E -.-> F
-    F --> G[Display Relevant Offers]
-```
-
 #### Post a "Sell Offer"
 
 - Enter the amount in (Bitcoin or Currency)
