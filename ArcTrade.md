@@ -4,6 +4,10 @@ This specification describes ArcTrade, a simple protocol for trading products, s
 
 ArcTrade enables users to connect to topic-based channels, post buy/sell offers, and engage in secure, reputation-based trading with other users. Privacy and reputation management features ensure that users can trade at their desired level of anonymity while building trust within the community.
 
+By combining Nostr's flexible primitives with a choose-your-own-relay model, ArcTrade enables a wide range of trading relationships from fully anonymous to verified based on user preferences.
+
+ArcTrade facilitates the exchange of both digital assets like bitcoin and real-world assets like fiat currency or goods. It offers direct on-ramps and off-ramps between decentralized and traditional finance without reliance on any centralized party.
+
 ### Basic Concepts
 - Channels - Topic-based messaging groups. Users join channels focused on currencies they want to trade, like #btc-usd.
 - Identities - Each user has a unique identity represented by a public key. Users can have multiple identities for varying levels of privacy.
