@@ -1,8 +1,21 @@
 ## ArcTrade, a lightweight Nostr trading protocol
 
-This specification describes ArcTrade, a simple protocol for trading on Nostr with an initial focus on buying and selling Bitcoin. We use Nostr to facilitate seamless transactions between users without hosting orderbooks, wallets, or directly mediating trades.
+This specification describes ArcTrade, a simple protocol for trading products, services or assets on decentralized networks. It facilitates peer-to-peer transactions between users without centralized orderbooks, wallets, or intermediaries.
 
-Initially focused on Bitcoin trading, the platform will enable users to select channels based on their currency interests, post buy/sell offers, and engage in secure, reputation-based trading with other users. Privacy and reputation management features ensure that users maintain their desired level of anonymity while establishing trust within the trading community. ArcTrade will serve as a foundation for developing an expansive, decentralized marketplace for various products, services, and digital assets.
+ArcTrade enables users to connect to topic-based channels, post buy/sell offers, and engage in secure, reputation-based trading with other users. Privacy and reputation management features ensure that users can trade at their desired level of anonymity while building trust within the community.
+
+
+
+### Basic Concepts
+- Channels - Topic-based messaging groups. Users join channels focused on currencies they want to trade, like #btc-usd.
+- Identities - Each user has a unique identity represented by a public key. Users can have multiple identities for varying levels of privacy.
+- Offers - Buy and sell offers posted to channels contain details on the amount, price, and payment methods. Offers are encrypted to selected recipients.
+- Reputation - Calculated based on transaction history and ratings from other users. Displayed next to offers to indicate counterparty risk.
+- Payments - Users arrange payments outside of the protocol once an offer is accepted. Many options are supported like on-chain, bank transfer, payment apps, and in-person.
+
+
+
+
 
 ### Basic UX
 
