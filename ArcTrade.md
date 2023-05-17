@@ -167,8 +167,8 @@ Accepted orders are shown in a special section called "Accepted Orders"
 
 ## Trading Protocol Integration
 
-TODO: Make sure kind42 content fields are string
-TODO: Specify content goes in `a` tags
+- **TODO: Make sure kind42 content fields are string**
+- **TODO: Specify content goes in `a` tags**
 
 The meta channel is the root of all Arcade trading channels.
 
