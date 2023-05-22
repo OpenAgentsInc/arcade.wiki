@@ -19,6 +19,34 @@
 
 ***
 
+### #1 - Peer-to-Peer Bitcoin Trading
+
+Top of the screen:  
+
+-   A search bar to search for specific buy or sell offers by location, payment method, username, etc.  
+-   Next to the search bar, a filter icon that would open filters like location, payment methods, currencies, reputation, limits, etc. But don't show the actual filters on this screen.
+
+The main content area:
+
+-   Show 3 featured buy and sell offers in a top section with the username (or anonymous if preferred), location (just city/country), payment methods, price, and limits 
+-   Below the featured section show 10-15 more condensed buy and sell listings including just the username/anonymous, location, payment methods and price  
+-   Each offer listing should link to a details page with more info and the ability to transact (not created for this mockup) 
+
+On the right side of the screen:
+
+-    A "Top traders" section highlighting 2-3 reputable frequent traders on the platform including their username, number of trades, and average rating   
+-   Under the top traders, show a "Payment methods" section highlighting the top 2-3 payment options like PayPal, bank transfer, gift cards, etc.  to give users an idea of what's popular for trading bitcoin on the platform. 
+-   At the very bottom right, a link to "See all offers" which would link to additional buy and sell listings. 
+
+Footer of the screen:
+
+-   Links to "About us", "How to trade", "Fees", "Verify account" (if ID verification is required), and your company name in the center of the footer
+
+This single screen demonstrates featured and list view offers, information on top traders and preferred payment methods, as well as links to more details and account resources. The user can get a sense of what kind of bitcoin trading options and experience will be available on the platform from viewing this mockup. Please let me know if you have any other questions!
+
+---
+
+
 ### #4 - Event Listings
 
 Top of the screen:
