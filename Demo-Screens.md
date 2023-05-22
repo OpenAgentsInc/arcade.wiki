@@ -162,3 +162,105 @@ Footer of the screen:
 This single screen demonstrates searching for and viewing available rentals on a map, with the top recommended options shown in the right sidebar. The links in the footer provide more details and the price range gives context on what users can expect to pay. The mockup shows filtering for location but additional filter options could easily be added. The user can get a sense of browsing homestay and rental options and going through the booking process based on this screen.
 
 Let me know if you have any feedback or suggestions for improving this short-term rental screen mockup! I'm happy to revise it.
+
+---
+ 
+### #6 - Handcrafted Goods Marketplace
+
+Top of the screen:   
+
+-   A search bar to search by product or maker name keyword
+
+The main content area:
+
+-   Show categories in a left sidebar: 
+    - Art
+    - Clothing
+    - Jewelry
+    - Furnishings
+    - Home decor  
+-   When a category is selected, show 8-12 product listings in a scrollable list view including:
+    - Photo
+    - Price 
+    - Maker name 
+    - Location  
+    - Selecting a product listing should link to the product page with photos, description, maker info, shipping details, reviews, and an "Add to cart" button. (not created for this mockup)  
+
+Footer of the screen: 
+
+-   Links to "About us", "How to buy and sell", "Shop by region", "For makers", and your company name in the center of the footer  
+-   At the bottom of the footer show your company tagline if you have one. For example, "Handmade with love" or "Discover unique goods from independent makers".
+
+---
+
+ ### #7 - Peer-to-Peer Lending   
+
+Top of the screen:   
+
+-   A search bar to search for loan listings by amount, interest rate, duration, etc.
+-   Next to the search bar, a filter icon that would open options to filter by loan purpose, risk level, loan amount, duration, etc. But don't show the actual filters on this screen.   
+
+The main content area:
+
+-   Show 3 featured loan requests in a top section with info like:
+    - Loan amount 
+    - Interest rate
+    - Duration 
+    - Purpose 
+    - Risk level
+    - Amount funded so far 
+-   Below the featured section show 8-10 additional loan listings including:
+    - Loan amount 
+    - Interest rate
+    - Duration   
+    - Progress bar showing amount funded so far
+-   Selecting a loan listing should link to the listing page with details, comments from the borrower, and an option to fund the loan. (not created for this mockup)
+
+On the right side of the screen:   
+
+-   A "Top lenders" section highlighting 2-3 reputable frequent lenders including their username, amount lent, and repayment rate.  
+-   Under top lenders, show a "Funding methods" section highlighting the top 2 ways lenders add funds like linked bank accounts, wire transfers, mailing a check, etc.  
+
+Footer of the screen:
+
+-   Links to "About us", "How to lend", "Verification", "FAQ", and your company name in the center of the footer
+-    At the bottom, show a summary of lending stats like "$750,000 lent to date" and "97% repayment rate."  
+
+This mockup demonstrates options for lenders to browse loan listings, see the top lenders and funding methods, access more details and resources. Borrowers can also get a sense of listing a loan request and providing the right type of info to get funded. The stats summary adds credibility. The user can understand the peer-to-peer loan experience through this single screen.
+
+---
+
+### #8 - Charitable Donations  
+
+Top of the screen:   
+
+-   A search bar to search for charities by name, location, cause, etc. 
+-   Next to the search bar, a filter icon that would open category filters like health, education, environmentalism, community, etc. But don't show the actual filters on this screen.
+
+The main content area:
+
+-   Show 3 featured charities in a top section with: 
+    - Charity name and logo
+    - Mission statement 
+    - Location
+    - Rating 
+    - Unfunded needs section showing 1-2 of the charity's greatest current needs 
+    - Donate button 
+-   Below the featured section show 8 additional charity listings including:
+    - Charity name and logo 
+    - Mission 
+    - Location  
+    - Rating
+    - Selecting a charity should link to the charity profile with photos, videos, missions, stories, reviews and a donate button. (not created for this mockup)  
+
+On the right side of the screen:  
+
+-   A "Highest rated charities" section highlighting 2 top-rated local charities according to a third-party nonprofit watchdog. Show charity name, logo, and rating.    
+-   Below ratings, a "Ways to donate" section highlighting 3 options like donate online, donate by phone, mailed check.
+
+Footer of the screen:  
+
+-   Links to "About us", "Our nonprofit partners", "Start a campaign", "Sponsor a charity", and your company name in the center of the footer
+-   At the bottom, show the total amount donated through your platform to give users an idea of the impact. For example, "Together, we've donated over $2 million to charities around the world."  
+
+This mockup shows options for filtering and discovering new charities, viewing current needs and causes, accessing ratings and reviews. The total donated amount builds additional credibility. The links provide more context on the platform. The user can get a sense of how to research and donate to charities from this single screen.
