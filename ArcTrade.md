@@ -168,7 +168,7 @@ Accepted orders are shown in a special section called "Accepted Orders"
 ## Trading Protocol Integration
 
 - **TODO: Make sure kind42 content fields are string**
-- **TODO: Specify content goes in `a` tags**
+- **TODO: Specify content goes in `x` tags**
 
 The meta channel is the root of all Arcade trading channels.
 
@@ -351,8 +351,9 @@ NIPs:
 - NIP-28 Channels
 - NIP-32 Reputation
 
-Interesting tags used:
+Interesting NIP-12 tags used:
 
 - `r` - reference
 - `c` - currency pair (nonstandard)
 - `g` - geohash
+- `x` - ArcTrade exchange
