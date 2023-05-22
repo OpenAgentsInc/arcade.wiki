@@ -1,4 +1,4 @@
-## Demo Screens
+## Eight demo screens
 
 1. Peer-to-peer bitcoin trading screen: Show a screen with a list of buy and sell offers for bitcoin from other individuals. Allow users to filter and sort the offers. Show details for each offer like payment methods, limits, location, reputation, etc. 
 
