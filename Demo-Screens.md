@@ -42,10 +42,39 @@ Footer of the screen:
 
 -   Links to "About us", "How to trade", "Fees", "Verify account" (if ID verification is required), and your company name in the center of the footer
 
-This single screen demonstrates featured and list view offers, information on top traders and preferred payment methods, as well as links to more details and account resources. The user can get a sense of what kind of bitcoin trading options and experience will be available on the platform from viewing this mockup. Please let me know if you have any other questions!
+This single screen demonstrates featured and list view offers, information on top traders and preferred payment methods, as well as links to more details and account resources. The user can get a sense of what kind of bitcoin trading options and experience will be available on the platform from viewing this mockup. 
 
 ---
 
+ Here are the details I would include on a single ridesharing screen mockup:
+
+Top of the screen:  
+
+-   A pickup location search bar to enter a starting point for a ride  
+-   Next to the pickup search bar, a destination search bar to enter an ending point for the ride
+-   Below the search bars, show options to select the type of ride needed like "Now", "Later", "Schedule a ride" 
+
+The main content area:
+
+-   Show a map view of the local area with markers indicating the locations of available drivers  
+-   List 3-5 of the closest available drivers on the right side of the map with info like:
+    - Driver name and photo
+    - Vehicle details (make, model, year) 
+    - License plate number 
+    - Rating 
+    - Approximate travel time to your pickup location   
+-   Selecting a driver from the list should link to booking the ride (not created for this mockup)
+
+Footer of the screen:
+
+-   Estimated fare ranges for the different ride options (now, later, scheduled) so users know what to expect to pay    
+-   Links to "About us", "How it works", "Payment", "Promo codes", and your company name in the center of the footer  
+
+-   Note: You could also show fare estimates and an option to book the ride directly on the map view by tapping on a driver's marker. But keep the right sidebar listing as an alternative way to select a driver.
+
+This single screen demonstrates the key functionality of searching for pickup and drop-off locations, viewing available drivers on a map, and selecting and booking a driver. The estimated fare info and links in the footer provide more details and resources. The user can understand the overall experience of booking a ridesharing service through this mockup.
+
+---
 
 ### #4 - Event Listings
 
@@ -74,4 +103,4 @@ Footer of the screen:
 -   Links to "About us", "How it works", "Customer service", "Sell tickets", and your company name in the center of the footer
 
 
-This single screen mockup demonstrates filtering events, featured events, list view events, recommended and popular events sections as well as links to more details and information. The user can get a good sense of browsing and finding events from just this one screen. Please let me know if you would like me to clarify or expand on any part of these recommendations. I'm happy to assist further in developing the mockups!
+This single screen mockup demonstrates filtering events, featured events, list view events, recommended and popular events sections as well as links to more details and information. The user can get a good sense of browsing and finding events from just this one screen.
