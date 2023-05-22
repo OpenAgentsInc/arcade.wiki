@@ -133,3 +133,32 @@ Footer of the screen:
 
 
 This single screen mockup demonstrates filtering events, featured events, list view events, recommended and popular events sections as well as links to more details and information. The user can get a good sense of browsing and finding events from just this one screen.
+
+---
+
+#5. Homestay/short-term rental
+
+Top of the screen:   
+
+-   A location search bar to enter a city, neighborhood or address to search for rentals
+-   Next to the search bar, a filter icon that would open options like price, ratings, amenities, etc. But don't show the actual filters on this screen.
+
+The main content area:
+
+-   Show a map view of the local area with markers indicating the locations of available rentals  
+-   List 3-5 of the top recommended rentals on the right side of the map with info like:
+    - Property type (entire place, private room, shared room) 
+    - Price per night
+    - Photo
+    - Rating 
+    - Amenities (kitchen, wifi, free parking, etc.) 
+-   Selecting a listing from the right sidebar should open a popup on the map with photos and a description, reviews and a "Request to book" button. (not created for this mockup)
+
+Footer of the screen: 
+
+-   Links to "About us", "How it works", "Travel insurance", "List your space", and your company name in the center of the footer  
+-   Show the price range for rentals in the selected location to give users an idea of what is available in their budget. For example, "$50 to $200 per night based on your search location and filters."
+
+This single screen demonstrates searching for and viewing available rentals on a map, with the top recommended options shown in the right sidebar. The links in the footer provide more details and the price range gives context on what users can expect to pay. The mockup shows filtering for location but additional filter options could easily be added. The user can get a sense of browsing homestay and rental options and going through the booking process based on this screen.
+
+Let me know if you have any feedback or suggestions for improving this short-term rental screen mockup! I'm happy to revise it.
