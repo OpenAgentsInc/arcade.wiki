@@ -136,7 +136,7 @@ This single screen mockup demonstrates filtering events, featured events, list v
 
 ---
 
-#5. Homestay/short-term rental
+### #5. Homestay/short-term rental
 
 Top of the screen:   
 
