@@ -34,9 +34,9 @@ The main content area:
 On the right side of the screen:  
 
 -   A "Recommended for you" section with 2-3 event recommendations based on the user's location and category preferences 
--     Show the event name, date/time and an image for each recommended event
+  -   Show the event name, date/time and an image for each recommended event
 -   Under the recommendations, a "Most popular near you" section showing 2-3 top events in the local area  
--     Show the event name, date/time, location and an image for each popular event  
+  -   Show the event name, date/time, location and an image for each popular event  
 -   At the very bottom right, a link to "See more events" which would link to additional listings   
 
 Footer of the screen:
