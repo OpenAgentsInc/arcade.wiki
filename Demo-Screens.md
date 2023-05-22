@@ -1,3 +1,5 @@
+## Demo Screens
+
 1. Peer-to-peer bitcoin trading screen: Show a screen with a list of buy and sell offers for bitcoin from other individuals. Allow users to filter and sort the offers. Show details for each offer like payment methods, limits, location, reputation, etc. 
 
 2. Ridesharing screen: Show a map with available drivers in the area. Allow users to input a pickup and drop-off location to get fare estimates and request a ride. Show driver details like vehicle info, ratings, etc. 
@@ -17,7 +19,7 @@
 
 ***
 
-#4 - Event Listings
+### #4 - Event Listings
 
 Top of the screen:
 
