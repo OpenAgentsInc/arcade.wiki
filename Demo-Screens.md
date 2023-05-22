@@ -46,7 +46,7 @@ This single screen demonstrates featured and list view offers, information on to
 
 ---
 
- Here are the details I would include on a single ridesharing screen mockup:
+### #2 - Ridesharing
 
 Top of the screen:  
 
@@ -73,6 +73,35 @@ Footer of the screen:
 -   Note: You could also show fare estimates and an option to book the ride directly on the map view by tapping on a driver's marker. But keep the right sidebar listing as an alternative way to select a driver.
 
 This single screen demonstrates the key functionality of searching for pickup and drop-off locations, viewing available drivers on a map, and selecting and booking a driver. The estimated fare info and links in the footer provide more details and resources. The user can understand the overall experience of booking a ridesharing service through this mockup.
+
+---
+
+### #3 - Food Delivery
+
+ Here are the details I would include on a single food delivery screen mockup:
+
+Top of the screen:     
+
+-   A location search bar to enter an address for food delivery 
+-   Next to the search bar, a filter icon that would open options like cuisine type, dietary needs, open now, ratings, etc. But don't show the actual filters on this screen.
+
+The main content area:
+
+-   Show 8-12 restaurant options in a scrollable list view including:
+    - Restaurant name and logo (if available)
+    - Estimated delivery time   
+    - An option to mark the restaurant as a "Favorite" 
+    - A "View menu" button to see menu items and add to your cart (not created for this mockup)
+-   The restaurants should be sorted by estimated delivery time with the fastest options at the top, or you can use different sort options if the filters are opened.  
+
+Footer of the screen: 
+
+-   Links to "About us", "How it works", "Payments", "FAQ", and your company name in the center of the footer   
+-   Estimated delivery times section: Show 3 options like 30 min or less ($5.99 fee), 60 min ($3.99 fee), Asap (fees waived) as an example
+
+-   Note: You may also want to include the user's delivery address at the top under the location search bar to confirm it is correct before showing restaurant options. 
+
+This single screen demonstrates searching for and selecting a delivery address, viewing restaurant options, sorting/filtering those options, and understanding the delivery time frames and fees. The user can get a sense of how the food delivery experience will work from this mockup. The links and info in the footer provide more details and resources about the service. Please let me know if you have any other questions!
 
 ---
 
