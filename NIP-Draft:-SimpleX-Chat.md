@@ -1,7 +1,7 @@
 NIP-XX  
 ======  
 
-_NOTE: This version is mainly AI generated based on the relevant specs and should not be taken too seriously._
+_NOTE: This version is mainly AI generated based on the relevant specs and should not be taken too seriously. Comments/insults [welcome on Twitter](https://twitter.com/ArcadeCityMayor/status/1662111557457698816)_
 
 SimpleX Chat
 ------------
