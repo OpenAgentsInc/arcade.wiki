@@ -1,6 +1,8 @@
 NIP-XX  
 ======  
 
+_NOTE: This version is mainly AI generated based on the relevant specs and should not be taken too seriously._
+
 SimpleX Chat
 ------------
 
