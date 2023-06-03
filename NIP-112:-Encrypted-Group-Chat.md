@@ -6,7 +6,7 @@ Encrypted Group Chat
 
 `draft` `optional` `author:earonesty` 
 
-This NIP defines new event kinds for encrypted group chat. 
+This NIP defines new event kinds for encrypted group chat with optional forward secrecy guidelines. 
 
 This NIP builds on then encryption from NIP-44, the gift-wrap of NIP-59 and the distributed chat channel management of NIP-28.
 
