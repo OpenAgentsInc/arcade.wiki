@@ -191,7 +191,7 @@ For [NIP-10](10.md) relay recommendations on replies and on channel creation inf
 Future extensibility
 --------------------
 
-We reserve wrapped-event kinds 404-409 for other events related to chat, to potentially include new types of media (photo/video), delegation, moderation, mute, hide, etc.
+We reserve wrapped-event kinds 407-419 for other events related to chat, to potentially include new types of media (photo/video), delegation, moderation, mute, hide, etc.
 
 Motivation
 ----------
