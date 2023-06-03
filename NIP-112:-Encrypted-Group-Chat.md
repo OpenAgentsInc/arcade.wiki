@@ -178,6 +178,6 @@ Any member of the group can, implicitly, invite new members to the group, since 
 
 Further, if any single participant of the group chat leaks the shared secret ( whether intentionally or by accident), all the messages (past or future) can then be decrypted by others.
 
-Frequent 403 events can help mitigate these attacks.
+Frequent 403 events can help mitigate these attacks.  
 
-
+Claims of "forward" secrecy in mobile applications are often disingenuous.   Many mobile applications, like telegram, allow users to purchase a new phone and restore their account with historic messages intact.   If this is the possible, for any application, then there is no forward secrecy.
