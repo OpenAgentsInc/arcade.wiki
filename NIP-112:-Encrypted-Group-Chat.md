@@ -14,12 +14,12 @@ It works by creating a shared secret that is used to encrypt the group or channe
 
 It reserves 4 event kinds (104) for immediate use.
 
-- `[1059](https://github.com/nostr-protocol/nips/pull/468) - encrypted gift-wrap, can be used by many protocols`
-- `400  - wrapped kind: create encrypted channel`
-- `401  - wrapped kind: invite to encrypted channel`
-- `402  - wrapped kind: send encrypted message`
-- `403  - wrapped kind: change channel metadata`
-- `404  - wrapped kind: moved to new channel`
+- [`1059`](https://github.com/nostr-protocol/nips/pull/468) - encrypted gift-wrap, can be used by many protocols
+- `400`  - wrapped kind: create encrypted channel
+- `401`  - wrapped kind: invite to encrypted channel
+- `402`  - wrapped kind: send encrypted message
+- `403`  - wrapped kind: change channel metadata
+- `404`  - wrapped kind: moved to new channel
 
 
 ## Kind 1059: Encrypted Gift Wrap
