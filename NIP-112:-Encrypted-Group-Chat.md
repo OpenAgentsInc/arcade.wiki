@@ -119,8 +119,8 @@ Inner-root message:
 
 ```json
 {
-    "content": <string>,
-    "tags": [["e", <kind_400_event_id>, <relay-url-where-it-was-seen>, "root"],
+    "content": <NEW COPY OF CHANNEL METADATA>,
+    "tags": [["e", <kind_400_event_id>, <relay-url-where-it-was-seen>, "root"], <optional expiration tag>]
     ...
 }
 ```
