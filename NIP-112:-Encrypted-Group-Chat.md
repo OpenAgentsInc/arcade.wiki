@@ -17,8 +17,8 @@ It reserves 4 event kinds (104) for immediate use.
 - [`1059`](https://github.com/nostr-protocol/nips/pull/468) - encrypted gift-wrap, can be used by many protocols
 - `400`  - wrapped kind: create encrypted channel
 - `401`  - wrapped kind: invite to encrypted channel
-- `402`  - wrapped kind: send encrypted message
-- `403`  - wrapped kind: change channel metadata
+- `402`  - wrapped kind: change channel metadata
+- `403`  - wrapped kind: send encrypted message
 - `404`  - wrapped kind: moved to new channel
 
 
@@ -142,16 +142,18 @@ Inner-reply to another message:
 
 ### Wrapped-kind 404: Removing Participants
 
-Send a Wrapped Kind 404
+Send a Wrapped Kind 404 (similar to 401)
 
 Once a group is created, all participants know the shared-secret, so to remove a participant, we need to create a new group.
 
-To do, this the creator of the group sends out a kind 404 individualy to every member of the new group, *excluding the removed participants*.
+To do, this the creator of the group issues a new 400 event.
+
+Then the creator sends out a kind 404 individually to every member of the new group, *excluding the removed participants*.
 
 ```json
 {
-    "content": <OPTIONAL: JSON STRING COPY OF CHANNEL METADATA>,
-    "tags": [["e", <previous-kind-400-or-404>, <relay-url>], ["privkey", [<channel-private-key>]]
+    "content": "optional friendly invite message",
+    "tags": [["e", <previous-kind-400>, <relay-url>], ["e", <new-kind-400>, <relay-url>], ["privkey", [<channel-private-key>]]
 }
 ```
 Clients SHOULD ignore wrapped-kind 404 messages from anyone but the current owner of a group. 
@@ -160,7 +162,9 @@ Clients SHOULD ignore messages to the previous group that occur after their rece
  
 Clients use kind 404 to find out which was the precursor channel(s) to this new channel, and should attempt to display all old and new channels in a chain seamlessly to the user as a unified channel history.
 
-Clients SHOULD consider the new metadata as authoritative.  
+Clients SHOULD consider the new channel metadata as authoritative.  
+
+Clients MAY discard previous channel information, since it will no longer be used.
 
 ### Wrapped-kind 405: Delegate new owner
 
@@ -226,8 +230,10 @@ Provided that servers obey NIP-40 expiration tags, this will prevent an attacker
 
 Drawbacks
 ---------
-Any member of the group can, implicitly, invite new members to the group, since they have the private key.  Any member of a group can "doxx" other members by publishing their wrapped messages.
+Any member of the group can, implicitly, invite new members to the group, since they have the private key.  Any member of a group can "dox" other members by publishing their wrapped messages.
 
-Further, if any single participant of the group chat leaks the shared secret ( whether intentionally or by accident), all the messages (past or future) can then be decrypted by others.
+Any member of the group can spam the group, or otherwise DOS the group.
 
-The use of optional forward secrecy events can mitigate these attacks, provided the server is compliant
+If any single participant of the group chat leaks the shared secret ( whether intentionally or by accident), all the messages can then be decrypted by others until the next 400 and 404 rotation events.
+
+The use of optional frequent forward secrecy rotation events can mitigate these attacks, provided the server is compliant with the expiration times,
