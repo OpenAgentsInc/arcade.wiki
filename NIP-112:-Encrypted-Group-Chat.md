@@ -119,7 +119,7 @@ Inner-root message:
 
 ```json
 {
-    "content": <NEW COPY OF CHANNEL METADATA>,
+    "content": <string>,
     "tags": [["e", <kind_400_event_id>, <relay-url-where-it-was-seen>, "root"], <optional expiration tag>]
     ...
 }
@@ -150,7 +150,7 @@ To do, this the creator of the group sends out a kind 404 individualy to every m
 
 ```json
 {
-    "content": "optional personalized message as to why the group's key is changing",
+    "content": <OPTIONAL: JSON STRING COPY OF CHANNEL METADATA>,
     "tags": [["e", <previous-kind-400-or-404>, <relay-url>], ["privkey", [<channel-private-key>]]
 }
 ```
@@ -212,11 +212,11 @@ True forward secrecy relies on servers reliably discarding the intermediate data
 
 The owner of a channel can add a "expiration" tag to the channel creation message.
 
-The owner of a channel who adds a "expiration" tag SHOULD issue a 403 message before the expiration.   
+The owner of a channel who adds a "expiration" tag SHOULD issue a 404 message before the expiration.   
 
 All members of a channel SHOULD also adding a NIP-40 "expiration" tag to all messages sent to the channel using the duration (`expiration - created_at`) of the wrapped-400 create.
 
-Members of a channel MUST NOT send new messages if a 403 message has not been received before expiration.
+Members of a channel MUST NOT send new messages if a 404 message has not been received before expiration.
 
 Servers SHOULD obey NIP-40 expiration tags.
 
