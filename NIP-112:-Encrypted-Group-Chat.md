@@ -160,6 +160,7 @@ Clients SHOULD ignore messages to the previous group that occur after their rece
  
 Clients use kind 404 to find out which was the precursor channel(s) to this new channel, and should attempt to display all old and new channels in a chain seamlessly to the user as a unified channel history.
 
+Clients SHOULD consider the new metadata as authoritative.  
 
 ### Wrapped-kind 405: Delegate new owner
 
