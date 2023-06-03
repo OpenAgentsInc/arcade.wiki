@@ -136,27 +136,52 @@ Inner-reply to another message:
 }
 ```
 
-### Removing Participants
+### Wrapped-kind 404: Removing Participants
 
-Send a Wrapped Kind 403
+Send a Wrapped Kind 404
 
 Once a group is created, all participants know the shared-secret, so to remove a participant, we need to create a new group.
 
-To do, this the creator of the group sends out a kind 403 to every member of the new group, excluding the removed participants.
+To do, this the creator of the group sends out a kind 404 individualy to every member of the new group, *excluding the removed participants*.
 
 ```json
 {
-    "content": "{\"name\": \"Demo Channel\", \"about\": \"A test channel.\", \"picture\": \"https://placekitten.com/200/200\", \"privkey\": \"<private key of new channel>\", \"oldkey\": \"<private key of previous channel>\",}",
-    "tags": [["p", <channel-public-key>, <relay-url>]],
+    "content": "optional personalized message as to why the group's key is changing",
+    "tags": [["e", <previous-kind-400-or-404>, <relay-url>], ["privkey", [<channel-private-key>]]
 }
 ```
+Clients SHOULD ignore wrapped-kind 404 messages from anyone but the current owner of a group. 
 
-Clients SHOULD ignore wrapped-kind 403 messages from anyone but the creator of a group. 
-
-Clients SHOULD ignore messages to the old group that occur after their receive the first kind 403
+Clients SHOULD ignore messages to the previous group that occur after their receive the first kind 404.  In addition there is no longer a need to subscribe to the public keys of prior groups.
  
-Clients use kind 403 to find out which was the precursor channel to this new channel, and can optionally display both the old and new channel seamlessly to the user, with messages from the old channel and the new channel merged as a unified channel history.
+Clients use kind 404 to find out which was the precursor channel(s) to this new channel, and should attempt to display all old and new channels in a chain seamlessly to the user as a unified channel history.
 
+
+### Wrapped-kind 405: Delegate new owner
+
+To do, this the creator of the group sends out a wrapped-kind 405 to the main group public key.
+
+```json
+{
+    "content": "optional friendly invitation to own the group",
+    "tags": [["e", <400-event-id-of-group>, <relay-url>], ["p", <public-key-of-delegate>]]
+}
+```
+Clients SHOULD ignore wrapped-kind 405 messages from anyone but the current "owner" of a group. 
+Clients SHOULD ignore wrapped-kind 405 messages until they receive a 406 CLAIM message from the new "owner" of the group. 
+
+### Wrapped-kind 406: Accept ownership transfer
+
+To do, this the creator of the group sends out a wrapped-kind 405 to the main group public key.
+
+```json
+{
+    "content": "optional friendly hey, i'm in charge",
+    "tags": [["e", <event-id-of-405>, <relay-url>]]
+}
+```
+Clients SHOULD ignore wrapped-kind 406 messages unless they are signed by the delegate in the associated 405 message
+Clients SHOULD treat accepted delegates as the new owner of the group for all 404 and 405 messages.
 
 ## NIP-10 relay recommendations
 
