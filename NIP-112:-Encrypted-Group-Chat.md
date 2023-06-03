@@ -79,7 +79,11 @@ Update an encrypted channel's public metadata.
 
 Clients and SHOULD handle wrapped-kind 402 events similar to kind 0 `metadata` events.   Relays cannot distinguish this from other kind 1059 events.
 
-Clients SHOULD ignore kind wrapped-402 from pubkeys other than the pubkey that created the given channel using the corresponding wrapped-kind 400 event. In other words, only the creator of channel can send kind wrapped-402 events for a given channel; kind 402 for any channel sent by other people, even participants of that channel, are ignored.
+Clients SHOULD ignore kind wrapped-402 from pubkeys other than the current owner.
+
+The current owner of a channel is the pubkey that created the given channel using the corresponding wrapped-kind 400 event, or the current owner based on the 405-406 channel ownership delegation flow. 
+
+In other words, only the owner of a channel can *effectively* send kind wrapped-402 events; kind 402 for any channel sent by other people, even participants of that channel, are ignored.
 
 Clients SHOULD support basic metadata fields:
 
