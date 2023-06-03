@@ -180,4 +180,4 @@ Further, if any single participant of the group chat leaks the shared secret ( w
 
 Frequent 403 events can help mitigate these attacks.  
 
-Claims of "forward" secrecy in mobile applications are often disingenuous.   Many mobile applications, like telegram, allow users to purchase a new phone and restore their account with historic messages intact.   If this is the possible, for any application, then there is no forward secrecy.
+Claims of "forward" secrecy in mobile applications are often disingenuous.   Many mobile applications, like telegram, allow users to purchase a new phone and restore their account with historic messages intact - therefore this is not forward secrecy.   It would be trivial for nostr to implement forward secrecy, by issuing frequent 403 messages - but the flaw is that if a client leaks their identity private key, they can still read all old messages by walking the ratchet forward from inception.
