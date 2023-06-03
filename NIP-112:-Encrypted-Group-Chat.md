@@ -201,14 +201,32 @@ Motivation
 ----------
 This is the easiest way to allow the use of group chat with select group of people, while hiding metadata.
 
+Optional Forward Secrecy
+------------------------
+
+Claims of "forward" secrecy in mobile applications can be disingenuous.   Many mobile applications allow users to purchase a new phone and restore their account with historic messages intact - therefore this is not forward secrecy.
+
+True forward secrecy relies on servers reliably discarding the intermediate data - in addition to frequent key rotations, or prev-key ratcheting.   A trusted server, for example, can be requested to discard old messages, by adding an optional NIP-40 expiration.
+
+### OPTIONAL forward secrecy extension
+
+The owner of a channel can add a "expiration" tag to the channel creation message.
+
+The owner of a channel who adds a "expiration" tag SHOULD issue a 403 message before the expiration.   
+
+All members of a channel SHOULD also adding a NIP-40 "expiration" tag to all messages sent to the channel using the duration (`expiration - created_at`) of the wrapped-400 create.
+
+Members of a channel MUST NOT send new messages if a 403 message has not been received before expiration.
+
+Servers SHOULD obey NIP-40 expiration tags.
+
+Provided that servers obey NIP-40 expiration tags, this will prevent an attacker from reading old group messages before the expiration.
+
+
 Drawbacks
 ---------
 Any member of the group can, implicitly, invite new members to the group, since they have the private key.  Any member of a group can "doxx" other members by publishing their wrapped messages.
 
 Further, if any single participant of the group chat leaks the shared secret ( whether intentionally or by accident), all the messages (past or future) can then be decrypted by others.
 
-Frequent 403 events can help mitigate these attacks.  
-
-Claims of "forward" secrecy in mobile applications are often disingenuous.   Many mobile applications, like telegram, allow users to purchase a new phone and restore their account with historic messages intact - therefore this is not forward secrecy.   
-
-It would be trivial for nostr to implement this kind of "fake" forward secrecy, by issuing frequent 404 messages and ratcheting the group forward in a chain implicitly committing to the previous 404 event - but the flaw is that if a client leaks their identity private key, they can still read all old messages by walking the ratchet forward from inception.
+The use of optional forward secrecy events can mitigate these attacks, provided the server is compliant
