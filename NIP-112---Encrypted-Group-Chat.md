@@ -8,9 +8,9 @@ Encrypted Group Chat
 
 This NIP defines new event kinds for encrypted group chat. 
 
-This NIP builds on then encryption from NIP-44, the gift-wrap of NIP-59 and the distributed chat channel management NIP-28.
+This NIP builds on then encryption from NIP-44, the gift-wrap of NIP-59 and the distributed chat channel management of NIP-28.
 
-It works by creating a shared secret that is used to encrypt the group or channel messages. Only the participants know that secret, so only such members can read/write to this group chat.
+It works by creating a shared secret that is used to encrypt the group or channel messages. Only the participants know that secret, so only such members can read/write to this group chat.  This effectively hides metadata from external users.   See drawbacks below.
 
 It reserves 4 event kinds (104) for immediate use.
 
