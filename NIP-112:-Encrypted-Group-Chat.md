@@ -12,7 +12,7 @@ This NIP builds on the encryption from NIP-44, the gift-wrap of NIP-59 and the d
 
 It works by creating a shared secret that is used to encrypt the group or channel messages. Only the participants know that secret, so only such members can read/write to this group chat.  This effectively hides metadata from external users.   See drawbacks below.
 
-It reserves 4 event kinds (1059) for immediate use.
+It reserves 6 event kinds (1059 + 400-404) for immediate use.
 
 - [`1059`](https://github.com/nostr-protocol/nips/pull/468) - encrypted gift-wrap, can be used by many protocols
 - `400`  - wrapped kind: create encrypted channel
