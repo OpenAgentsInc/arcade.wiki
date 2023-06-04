@@ -6,7 +6,7 @@ Encrypted Group Chat
 
 `draft` `optional` `author:earonesty` 
 
-Obsolete See: https://github.com/nostr-protocol/nips/pull/580
+*This is obsolete but saved for reference* See: https://github.com/nostr-protocol/nips/pull/580 for updates and commentary.
 
 This NIP defines new event kinds for encrypted group chat with optional forward secrecy guidelines. 
 
