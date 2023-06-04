@@ -6,6 +6,8 @@ Encrypted Group Chat
 
 `draft` `optional` `author:earonesty` 
 
+Obsolete See: https://github.com/nostr-protocol/nips/pull/580
+
 This NIP defines new event kinds for encrypted group chat with optional forward secrecy guidelines. 
 
 This NIP builds on the encryption from NIP-44, the gift-wrap of NIP-59 and the distributed chat channel management of NIP-28.   It is similar to NIP38, with the exception that gift-wrap is used on every message, and issues like metadata leakage and optional forward secrecy are addressed. 
