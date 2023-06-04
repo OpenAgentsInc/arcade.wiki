@@ -8,7 +8,7 @@ Encrypted Group Chat
 
 This NIP defines new event kinds for encrypted group chat with optional forward secrecy guidelines. 
 
-This NIP builds on the encryption from NIP-44, the gift-wrap of NIP-59 and the distributed chat channel management of NIP-28.
+This NIP builds on the encryption from NIP-44, the gift-wrap of NIP-59 and the distributed chat channel management of NIP-28.   It is similar to NIP38, with the exception that gift-wrap is used on every message, and issues like metadata leakage and optional forward secrecy are addressed. 
 
 It works by creating a shared secret that is used to encrypt the group or channel messages. Only the participants know that secret, so only such members can read/write to this group chat.  This effectively hides metadata from external users.   See drawbacks below.
 
@@ -77,7 +77,7 @@ More than one relay can be recommended in the "e" tag.
 
 Update an encrypted channel's public metadata.
 
-Clients and SHOULD handle wrapped-kind 402 events similar to kind 0 `metadata` events.   Relays cannot distinguish this from other kind 1059 events.
+Clients and SHOULD handle wrapped-kind 402 events similar to kind 33 `replaceable` events.   Relays cannot distinguish this from other kind 1059 events.
 
 Clients SHOULD ignore kind wrapped-402 from pubkeys other than the current owner.
 
