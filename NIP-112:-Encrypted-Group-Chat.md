@@ -26,7 +26,7 @@ It reserves 6 event kinds (1059 + 400-404) for immediate use.
 
 For all encrypted group chat messages, the client first generates a kind 4XX message, as below.   
 
-Then they generate a new public/private keypair, and uses this to sign and encrypt the message.
+Then they generate a *new ephemeral* public/private keypair for each event, and uses this to sign and encrypt the message.
 
 The `content` is [NIP-44](https://github.com/nostr-protocol/nips/pull/574) encrypted JSON string with the temporary key, this is the inner event.
 
