@@ -153,7 +153,7 @@ Then the creator sends out a kind 404 individually to every member of the new gr
 ```json
 {
     "content": "optional friendly invite message",
-    "tags": [["e", <previous-kind-400>, <relay-url>], ["e", <new-kind-400>, <relay-url>], ["privkey", [<channel-private-key>]]
+    "tags": [["e", <previous-kind-400>, <relay-url>], ["e", <new-kind-400>, <relay-url>], ["privkey", <channel-private-key>]]
 }
 ```
 Clients SHOULD ignore wrapped-kind 404 messages from anyone but the current owner of a group. 
