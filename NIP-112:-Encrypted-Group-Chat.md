@@ -65,7 +65,7 @@ Invitations are sent directly to the participants of the channel.
 ```json
 {
     "content": "optional personalized invitation message",
-    "tags": [["e", <channel-create-event-id> <relay-urls>], ["privkey": [<channel-private-key>]],
+    "tags": [["e", channel-create-event-id, relay-urls], ["privkey": [channel-private-key]],
 }
 ```
 
@@ -99,7 +99,7 @@ Clients SHOULD mark the "e" tag to recommend a relay.
 ```json
 {
     "content": "{\"name\": \"Updated Demo Channel\", \"about\": \"Updating a test channel.\", \"picture\": \"https://placekitten.com/201/201\"}",
-    "tags": [["e", <channel-wrapped-400-event-id> <relay-url>]],
+    "tags": [["e", channel-wrapped-400-event-id, relay-url]],
     ...
 }
 ```
