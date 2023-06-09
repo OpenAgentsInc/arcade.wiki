@@ -41,3 +41,13 @@
       - If `showSplashScreen` is `true`, it renders a full-screen view with `SplashScreen` component and a light `StatusBar`
       - If `showSplashScreen` is `false`, it renders the `NewHomeDemo` component
   - `HudNavigator` is exported as a named export
+- `app/screens/NewHomeDemo.tsx` - A demo screen for the home page
+  - Imports required modules and components from expo-status-bar, react-native, react-native-reanimated, react-native-safe-area-context, and custom SVG icons from the project's components
+  - Defines `NewHomeDemo` as a function component
+    - Fetches bottom safe area insets using `useSafeAreaInsets`
+    - Renders a view with a light status bar, a scroll view containing an array of `ChannelDetail` components, and a bottom bar with SVG icons
+    - The bottom bar and each `ChannelDetail` are wrapped in an `Animated.View` for fade-in animations with varying delays and durations
+  - Defines `ChannelDetail` as a function component that returns a styled view with an image and text, used to simulate a channel card
+  - The `logoSize` constant is used to define the size of the SVG icons
+  - Styles are created using `StyleSheet.create`
+  - `NewHomeDemo` is exported as a named export
