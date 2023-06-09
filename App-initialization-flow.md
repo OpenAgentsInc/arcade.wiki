@@ -31,3 +31,13 @@
     - Utilizes `useBackButtonHandler` to determine if back navigation should be possible based on whether the current route is in `exitRoutes`
     - Returns `NavigationContainer` which wraps the `AppStack`, setting the theme based on the system's color scheme and passing any other props to the `NavigationContainer`
   - Exports `AppStackParamList` for type definition, `AppStackScreenProps` for screen props definition, `AppNavigator` as the main application navigator, and `NavigationProps` for the props definition
+- `app/navigators/HudNavigator.tsx` - A simple navigator responsible for displaying the splash screen and the home screen demo
+  - Imports necessary hooks and components from react, react-native, expo-status-bar, and other parts of the app
+  - Defines `HudNavigator` as a function component
+    - Initializes a state variable `showSplashScreen` using `useState` hook and sets it to `true`
+    - Uses the `useEffect` hook to set up a timer of 2 seconds (2000 milliseconds) after which it sets `showSplashScreen` to `false`
+      - `useEffect` also cleans up the timer to prevent potential memory leaks
+    - Conditional rendering is used based on the `showSplashScreen` state
+      - If `showSplashScreen` is `true`, it renders a full-screen view with `SplashScreen` component and a light `StatusBar`
+      - If `showSplashScreen` is `false`, it renders the `NewHomeDemo` component
+  - `HudNavigator` is exported as a named export
