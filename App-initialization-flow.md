@@ -24,7 +24,7 @@
     - Fetches the `isLoggedIn` state from the `userStore` in `useStores` hook
     - Returns a `Stack.Navigator` with no header, conditionally renders screens based on `isLoggedIn` state
       - If `isLoggedIn` is true, it sets up a list of screens with their corresponding components such as `Chat`, `Listing`, `User`, `EditProfile` etc.
-      - If `isLoggedIn` is false, it just shows the `Hud` screen, which could be a login or authentication screen
+      - If `isLoggedIn` is false, it just shows the `HudNavigator`, which is the work-in-progress UI refactor
   - The `AppNavigator` component:
     - Accepts `NavigationProps` and observes changes with the `observer` function
     - Uses the system color scheme with the help of `useColorScheme` hook
