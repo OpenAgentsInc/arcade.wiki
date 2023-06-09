@@ -2,4 +2,16 @@
   - Loads polyfills `isomorphic-webcrypto`, `text-encoding-polyfill`, `react-native-url-polyfill`, `react-native-get-random-values`
   - Imports App from `./app/app.tsx` and connects to RNBootSplash as IgniteApp
   - Registers the IgniteApp component with react-native and exports App as default
-- `app/app.tsx`
+- `app/app.tsx` - The root component of the application
+  - Initializes internationalization (`./i18n`) and sets up warnings handling (`./utils/ignoreWarnings`)
+  - Manages custom fonts loading via `useFonts` from `expo-font`
+  - Sets up a safety area for the app using `SafeAreaProvider` from `react-native-safe-area-context`
+  - Sets up deep linking for the app using `Linking` from `expo-linking` and provides a configuration for screens and paths
+  - Uses `useInitialRootStore` hook for initializing and rehydrating the root store of the application
+  - Manages navigation state persistence with `useNavigationPersistence` and uses the state to initialize `AppNavigator`
+  - Sets up an `ErrorBoundary` to catch and handle any unhandled errors occurring in the app
+  - Incorporates `RelayProvider` for handling data fetching with GraphQL and `GestureHandlerRootView` for managing user gesture interactions
+  - Checks if the app state is ready (fonts loaded, root store rehydrated, navigation state restored), if not, returns null to prevent rendering
+  - Once everything is ready, the app renders the `AppNavigator` inside `GestureHandlerRootView`, `RelayProvider`, and `ErrorBoundary`
+  - Also includes setup for `Reactotron` debugging tool with configurations like clearing on load, monitoring AsyncStorage, and logging the initial state and snapshots
+  - Exports the `App` function as default
