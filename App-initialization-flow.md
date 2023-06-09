@@ -1,4 +1,5 @@
-- Entry point: index.js
+- `index.js` - Entry point
   - Loads polyfills `isomorphic-webcrypto`, `text-encoding-polyfill`, `react-native-url-polyfill`, `react-native-get-random-values`
   - Imports App from `./app/app.tsx` and connects to RNBootSplash as IgniteApp
   - Registers the IgniteApp component with react-native and exports App as default
+- `app/app.tsx`
