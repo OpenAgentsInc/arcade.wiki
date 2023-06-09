@@ -15,3 +15,19 @@
   - Once everything is ready, the app renders the `AppNavigator` inside `GestureHandlerRootView`, `RelayProvider`, and `ErrorBoundary`
   - Also includes setup for `Reactotron` debugging tool with configurations like clearing on load, monitoring AsyncStorage, and logging the initial state and snapshots
   - Exports the `App` function as default
+- `app/navigators/AppNavigator.tsx` - Main app navigation configuration
+  - Imports necessary modules from react-navigation, mobx, react, react-native and other parts of the app
+  - Defines `AppStackParamList` for types of routes and screens available in the application
+  - Uses `createNativeStackNavigator` to create a new stack navigator, `Stack`, with the defined `AppStackParamList`
+  - The `AppStack` component:
+    - Uses `observer` function from `mobx-react-lite` to make it reactive
+    - Fetches the `isLoggedIn` state from the `userStore` in `useStores` hook
+    - Returns a `Stack.Navigator` with no header, conditionally renders screens based on `isLoggedIn` state
+      - If `isLoggedIn` is true, it sets up a list of screens with their corresponding components such as `Chat`, `Listing`, `User`, `EditProfile` etc.
+      - If `isLoggedIn` is false, it just shows the `Hud` screen, which could be a login or authentication screen
+  - The `AppNavigator` component:
+    - Accepts `NavigationProps` and observes changes with the `observer` function
+    - Uses the system color scheme with the help of `useColorScheme` hook
+    - Utilizes `useBackButtonHandler` to determine if back navigation should be possible based on whether the current route is in `exitRoutes`
+    - Returns `NavigationContainer` which wraps the `AppStack`, setting the theme based on the system's color scheme and passing any other props to the `NavigationContainer`
+  - Exports `AppStackParamList` for type definition, `AppStackScreenProps` for screen props definition, `AppNavigator` as the main application navigator, and `NavigationProps` for the props definition
