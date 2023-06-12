@@ -37,31 +37,17 @@
     - Returns `NavigationContainer` which wraps the `AppStack`, setting the theme based on the system's color scheme and passing any other props to the `NavigationContainer`
   - Exports `AppStackParamList` for type definition, `AppStackScreenProps` for screen props definition, `AppNavigator` as the main application navigator, and `NavigationProps` for the props definition
 - `app/navigators/TabNavigator.tsx` - Tab-based navigation configuration
-  - Imports necessary modules from react, react-native, and react-navigation
-  - Imports necessary components and screens from the app
-  - Defines the type `DemoTabParamList` to represent the available routes in the tab navigator
-  - Defines the type `DemoTabScreenProps` as a helper for generating navigation prop types for each route
-  - Creates a `Tab` using `createBottomTabNavigator` from `@react-navigation/bottom-tabs`
-  - Defines the `TabNavigator` function component
-    - Returns the `Tab.Navigator` component
-      - Sets the `headerShown` option to false to hide the header
-      - Sets the `tabBarHideOnKeyboard` option to true to hide the tab bar when the keyboard is visible
-      - Sets the initial route name to "Home"
+  - Imports necessary modules, components, and screens
+  - Defines `DemoTabParamList` and `DemoTabScreenProps` types
+  - Creates a `Tab` using `createBottomTabNavigator`
+  - Defines the `TabNavigator` component
+    - Returns the `Tab.Navigator` with options
+      - Hides the header and tab bar on keyboard
+      - Sets the initial route as "Home"
       - Renders three `Tab.Screen` components for each tab
-        - `Contacts` screen:
-          - Renders the `ContactsScreen` component
-          - Defines the `tabBarLabel` option as "Contacts"
-          - Sets the `tabBarIcon` option as a function that renders the `Profile` component as an SVG icon
-          - Adjusts the `style` of the icon based on the `focused` state
-        - `Home` screen:
-          - Renders the `HomeMessagesScreen` component
-          - Defines the `tabBarLabel` option as "Home"
-          - Sets the `tabBarIcon` option as a function that renders the `Chat` component as an SVG icon
-          - Adjusts the `style` of the icon based on the `focused` state
-        - `Profile` screen:
-          - Renders the `ProfileScreen` component
-          - Defines the `tabBarLabel` option as "Profile"
-          - Sets the `tabBarIcon` option as a function that renders the `Settings` component as an SVG icon
-          - Adjusts the `style` of the icon based on the `focused` state
-    - Defines styles for the tab icons using `StyleSheet.create`
-  - Exports the `TabNavigator` function component
+        - `Contacts` screen: Renders `ContactsScreen` with icon
+        - `Home` screen: Renders `HomeMessagesScreen` with icon
+        - `Profile` screen: Renders `ProfileScreen` with icon
+    - Defines styles for tab icons using `StyleSheet.create`
+  - Exports the `TabNavigator` component
+
