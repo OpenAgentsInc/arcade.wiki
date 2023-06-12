@@ -57,3 +57,18 @@
     - Defines `renderItem` function to render item components based on kind
     - Returns screen component with sidebar, status bar, and flash list
   - Defines styles using `StyleSheet.create`
+- `app/screens/ChatScreen.tsx` - Chat screen component
+  - Imports necessary modules, components, and hooks
+  - Defines `ChatScreen` function component
+    - Uses `observer` to make it reactive
+    - Retrieves Relay context and channel manager
+    - Pulls in navigation via hook
+    - Retrieves stores and channel from models
+    - Defines `leaveJoinedChannel` function to prompt for leaving channel
+    - Defines `back` function to handle back navigation
+    - Uses `useLayoutEffect` to set navigation options
+    - Uses `useFocusEffect` to handle new messages and subscription
+    - Uses `useEffect` to fetch messages
+    - Defines `renderItem` function to render message items
+    - Returns screen component with header, flash list, and channel message form
+  - Defines styles using `$` variables and `StyleSheet.create`
