@@ -68,7 +68,17 @@
     - Defines `back` function to handle back navigation
     - Uses `useLayoutEffect` to set navigation options
     - Uses `useFocusEffect` to handle new messages and subscription
+      - Defines `handleNewMessage` function to handle incoming messages
+      - Subscribes to channel updates using `channelManager.sub`
+        - Sets the callback to `handleNewMessage` to handle new messages
+        - Sets a filter to receive messages since the current timestamp
+        - Includes the private key if available
+      - Unsubscribes from channel updates on cleanup using `pool.unsub`
     - Uses `useEffect` to fetch messages
+      - Fetches messages for the channel using `channel.fetchMessages` and `channelManager`
+        - Retrieves messages from the channel by calling `getChannel(id)` on the channel store
+        - Fetches the messages using `channel.fetchMessages` with the channel manager
     - Defines `renderItem` function to render message items
     - Returns screen component with header, flash list, and channel message form
   - Defines styles using `$` variables and `StyleSheet.create`
+
