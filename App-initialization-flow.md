@@ -44,4 +44,16 @@
         - `Profile` screen: Renders `ProfileScreen` with icon
     - Defines styles for tab icons using `StyleSheet.create`
   - Exports the `TabNavigator` component
-
+- `app/screens/HomeMessagesScreen.tsx` - Home messages screen component
+  - Imports necessary modules, components, and hooks
+  - Defines colors object for styling
+  - Defines `HomeMessagesScreen` function component
+    - Uses `observer` to make it reactive
+    - Retrieves Relay context and channel manager
+    - Retrieves channels and private messages from user store
+    - Uses `useFocusEffect` to fetch private messages on focus
+    - Defines AI rooms data
+    - Combines channels, private messages, and AI rooms data
+    - Defines `renderItem` function to render item components based on kind
+    - Returns screen component with sidebar, status bar, and flash list
+  - Defines styles using `StyleSheet.create`
