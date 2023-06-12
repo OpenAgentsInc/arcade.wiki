@@ -24,30 +24,15 @@
     - Fetches the `isLoggedIn` state from the `userStore` in `useStores` hook
     - Returns a `Stack.Navigator` with no header, conditionally renders screens based on `isLoggedIn` state
       - If `isLoggedIn` is true, it sets up a list of screens with their corresponding components such as `Chat`, `Listing`, `User`, `EditProfile` etc.
-      - If `isLoggedIn` is false, it just shows the `HudNavigator`, which is the work-in-progress UI refactor
+      - If `isLoggedIn` is false, it renders the `AuthNavigator`, which handles the authentication flow
   - The `AppNavigator` component:
     - Accepts `NavigationProps` and observes changes with the `observer` function
     - Uses the system color scheme with the help of `useColorScheme` hook
     - Utilizes `useBackButtonHandler` to determine if back navigation should be possible based on whether the current route is in `exitRoutes`
     - Returns `NavigationContainer` which wraps the `AppStack`, setting the theme based on the system's color scheme and passing any other props to the `NavigationContainer`
+  - Exports `AppStackParamList` for type definition, `AppStackScreenProps` for screen props definition
+    - Accepts `NavigationProps` and observes changes with the `observer` function
+    - Uses the system color scheme with the help of `useColorScheme` hook
+    - Utilizes `useBackButtonHandler` to determine if back navigation should be possible based on whether the current route is in `exitRoutes`
+    - Returns `NavigationContainer` which wraps the `AppStack`, setting the theme based on the system's color scheme and passing any other props to the `NavigationContainer`
   - Exports `AppStackParamList` for type definition, `AppStackScreenProps` for screen props definition, `AppNavigator` as the main application navigator, and `NavigationProps` for the props definition
-- `app/navigators/HudNavigator.tsx` - A simple navigator responsible for displaying the splash screen and the home screen demo
-  - Imports necessary hooks and components from react, react-native, expo-status-bar, and other parts of the app
-  - Defines `HudNavigator` as a function component
-    - Initializes a state variable `showSplashScreen` using `useState` hook and sets it to `true`
-    - Uses the `useEffect` hook to set up a timer of 2 seconds (2000 milliseconds) after which it sets `showSplashScreen` to `false`
-      - `useEffect` also cleans up the timer to prevent potential memory leaks
-    - Conditional rendering is used based on the `showSplashScreen` state
-      - If `showSplashScreen` is `true`, it renders a full-screen view with `SplashScreen` component and a light `StatusBar`
-      - If `showSplashScreen` is `false`, it renders the `NewHomeDemo` component
-  - `HudNavigator` is exported as a named export
-- `app/screens/NewHomeDemo.tsx` - A demo screen for the home page
-  - Imports required modules and components from expo-status-bar, react-native, react-native-reanimated, react-native-safe-area-context, and custom SVG icons from the project's components
-  - Defines `NewHomeDemo` as a function component
-    - Fetches bottom safe area insets using `useSafeAreaInsets`
-    - Renders a view with a light status bar, a scroll view containing an array of `ChannelDetail` components, and a bottom bar with SVG icons
-    - The bottom bar and each `ChannelDetail` are wrapped in an `Animated.View` for fade-in animations with varying delays and durations
-  - Defines `ChannelDetail` as a function component that returns a styled view with an image and text, used to simulate a channel card
-  - The `logoSize` constant is used to define the size of the SVG icons
-  - Styles are created using `StyleSheet.create`
-  - `NewHomeDemo` is exported as a named export
