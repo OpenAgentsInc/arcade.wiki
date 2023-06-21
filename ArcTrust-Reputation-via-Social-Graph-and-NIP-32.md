@@ -2,7 +2,7 @@
 
 The NIP-32 label events on nostr can be noisy and spammy, but overlaying them onto your social graph can make sense of these ratings in the context of your personal web of trust.
 
-ArcLib will implement features for indexing a user's own social graph, querying it for distances between the user and a given pubkey, querying the relay pool for NIP-32 events labeling a given pubkey, and determining the overall reputation of the pubkey for any label (such as `trade` for scores related to ArcTrade). Implementing this inside of Arcade as a client-side reputation feature will be our first proof of concept. Work on this can be followed here: https://github.com/ArcadeLabsInc/arclib/pull/22
+ArcLib will implement features for indexing a user's own social graph in the ArcadeSocial class, querying it for distances between the user and a given pubkey, querying the relay pool for NIP-32 events labeling a given pubkey, and determining the overall reputation of the pubkey for any label (such as `trade` for scores related to ArcTrade). Implementing this inside of Arcade as a client-side reputation feature will be our first proof of concept. Work on this can be followed here: https://github.com/ArcadeLabsInc/arclib/pull/22
 
 ArcTrust is the next step: a remote API that crawls and indexes the nostr social graph and may be called to retrieve personalized social graph data to easily mark pubkeys in Arcade with reputation scores relative to the user.
 
