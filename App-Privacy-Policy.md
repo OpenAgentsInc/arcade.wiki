@@ -65,7 +65,7 @@ You can disable the "Automatically send usage statistics and crash reports" opti
 ## Legal Disclaimer
 ------------------------------------------------------------------------------
 
-While we strive to protect your privacy and data, transmission over the internet is not completely secure. Therefore, we cannot guarantee the absolute security of your data transmitted to our app; any transmission is at your own risk.
+While we strive to protect your privacy and data, transmission over the internet is not completely secure. Therefore, we cannot guarantee the absolute security of your data transmitted; any transmission is at your own risk.
 
 We reserve the right to update or change our Privacy Policy at any time. We will notify you of any changes by posting the new Privacy Policy on this page. Your continued use of the service after we post any modifications to the Privacy Policy on this page will constitute your acknowledgment of the modifications and your consent to abide and be bound by the modified Privacy Policy.
 
