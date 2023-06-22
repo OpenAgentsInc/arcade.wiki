@@ -1,4 +1,4 @@
-Read this document to understand how the *Arcade City App* uses data. The [latest version](https://github.com/ArcadeLabsInc/arcade/wiki/App-Privacy-Policy) of this document is available on our GitHub page.
+Read this document to understand how the *Arcade App* uses data. The [latest version](https://github.com/ArcadeLabsInc/arcade/wiki/App-Privacy-Policy) of this document is available on our GitHub page.
 
 For information on how we use data in connection with our websites, forums, and communications, please visit the [Website Privacy Policy](https://github.com/ArcadeLabsInc/arcade/wiki/Website-Privacy-Policy).
 
