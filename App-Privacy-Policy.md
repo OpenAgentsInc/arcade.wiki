@@ -1,67 +1,73 @@
-Read this document to understand how the *Arcade City App* uses data.  The  [latest version](https://github.com/ArcadeLabsInc/arcade/wiki/App-Privacy-Policy) of this document is on our github page.
+Read this document to understand how the *Arcade City App* uses data. The [latest version](https://github.com/ArcadeLabsInc/arcade/wiki/App-Privacy-Policy) of this document is available on our GitHub page.
 
-To learn how we use data to operate our websites, forums, and communications, visit the [Website Privacy Policy](https://github.com/ArcadeLabsInc/arcade/wiki/Website-Privacy-Policy).
+For information on how we use data in connection with our websites, forums, and communications, please visit the [Website Privacy Policy](https://github.com/ArcadeLabsInc/arcade/wiki/Website-Privacy-Policy).
 
-In this policy "we", "us", etc. refers to Arcade Labs, Inc. while "Arcade" refers to the app.
+In this policy, "we", "us", and similar terms refer to Arcade Labs, Inc., while "Arcade" refers to the app.
 
-Security & updates
-----------------------------------------------------------------------------------------------
+## Security & Updates
+-----------------------------------------------------------------------------
 
-Your app store automatically checks with us for updates, and on some devices will automaticall update the app. We have no control over your device's app updates, however, we recommend you do this to ensure you always have access to the latest security fixes. 
+Your app store automatically checks for updates from us, and on some devices, it may automatically update the app. We do not have control over your device's app updates; however, we recommend updating to ensure you have the latest security fixes. 
 
-We track user downloads and updates using standard app store metrics.  We do not have embedded marketing or data collection in the app.  No particular person's information can be identified in the statistics we produce.
+We monitor user downloads and updates using standard app store metrics. The app does not contain embedded marketing or data collection tools. The statistics we generate do not contain any personally identifiable information.
 
-You can also update to the latest version [here](https://github.com/ArcadeLabsInc/arcade/releases).
+You can manually update to the latest version [here](https://github.com/ArcadeLabsInc/arcade/releases).
 
 ### Encrypted Chat
 
-The Arcade App uses NIP 112, NIP4, and an "improved NIP4 with blinded sender" to encrypt your data.   Arcade does not attempt to obscure your IP address.   The relay you are connected to will know that you are sending encrypted messages, but will not be able to encrypt them.    
+The Arcade App employs NIP 112, NIP4, and an "improved NIP4 with blinded sender" to encrypt your data. Arcade does not obscure your IP address. The relay you are connected to will be aware that you are sending encrypted messages but will not be able to decrypt them. 
 
-Encrypted chat rooms never leak information about participants or room metadata, even to the relay.   Our optional enhanced-DM's also do not leak information to the relay.
+Encrypted chat rooms do not leak information about participants or room metadata, even to the relay. Our optional Enhanced DMs also do not leak information to the relay.
 
-Arcade plugins
--------------------------------------------------------------------------------------
+## Arcade Plugins
+------------------------------------------------------------------------------
 
-Arcade enables third parties "webview delivered apps" to interact with your public key and data.  While we make every effort to ensure these apps work well, it's possible that they can leak your public key in association with other data they collect.   Some plugin apps may be enabled to post on your behalf.   Arcade will prompt the user for these permissions, but it's always possible that these 3rd party applications can behave in ways the user does not expect with regards to privacy.
+Arcade allows third-party "webview delivered apps" to interact with your public key and data. We make every effort to ensure these apps function properly; however, they may potentially leak your public key in association with other data they collect. Some plugin apps may have the ability to post on your behalf. Arcade will prompt you for permissions, but it is possible that third-party applications may behave unexpectedly concerning privacy. We are not responsible for the practices of these third-party applications.
 
+## Location
+-----------------------------------------------------------------------------
 
-Location
--------------------------------------------------------------------------------------
+If you use an Arcade plugin that requires your location (e.g., ride-sharing), you will be prompted to grant permission. If you allow access, the plugin will receive an approximation of your location based on your IP address. Arcade does not store your IP address, but the plugin might.
 
-If you use an Arcade plugin, such as ride sharing, that wants to determine your location, you will be asked whether you want it to be allowed to know where you are. If you click yes to this message, then the website will be sent an approximation of where you are based on your IP address. Your IP address will not be stored by Arcade, but it may be stored by the ride-sharing plugin.
+## Ads
+-----------------------------------------------------------------------------
 
+Arcade offers certain "premium services," including custom high-speed relays, event search indexing, and more. These services are clearly marked within the app. You can either purchase these services or opt to view ads as a form of payment. Be aware that interacting with advertising networks can lead to a significant loss of privacy. Arcade never shares your private data, chats, or summaries thereof with advertisers. However, advertisers may employ cookies, geotracking, and other methods to correlate user interests. Arcade does not engage in these activities directly and will always inform you before enabling any tracking in exchange for free services.
 
-Ads
----------------------------------------------------------------------------
+## Arcade Trust Service
+------------------------------------------------------------------------------
 
-Certain services provided by Arcade are considered "premium services".   These include custom high speed relays, event search indexing, and other services.  These are clearly marked in the app.   As a user, you may purchase these services, or you may choose to pay for them by enabling Ads.   You should be aware that there is always a significant loss of privacy when working with advertising networks.   At no time does arcade publish your private data, private chats, or summaries of this information to advertisers.   However, it may appear that this is the case, because advertisers can use cookies, geotracking and other mechanisms to correlate user interests.   Arcade does not engage in these activities directly, and will always warn you when enabling this sort of tracking in exchange for free services.
+The Arcade Trust Service is an API endpoint allowing the Arcade app to query social trust scores. This information is collected from public Nostr events, including NIP-32 reviews. While the service does not collect personally identifiable information, we do gather aggregate data on usage patterns and effectiveness. You can enable or disable this service in the app settings.
 
+## How We Improve Arcade
+------------------------------------------------------------------------------
 
-Arc Trust Service
------------------------------------------------------------------------------------------
+### Diagnostic Reports
 
-The arc trust service is an api endpoint allowing the Arcade app to query for social trust scores.   All of this information is collected from public nostr events, including NIP-32 reviews.  This service does not collect any personally identifiable information, however we do collect summary information about how often it's used, where it's used and whether it's useful.  You can enable and disable this service in app settings.
+If Arcade crashes or freezes, it generates a report that can be optionally sent tous to help diagnose and resolve the issue. This report contains technical information about your device and the event that caused the problem, but does not include data that can be used to identify you.
 
-
-How we improve Arcade
--------------------------------------------------------------------------------------------------------------
-
-### Diagnostic reports
-
-If Arcade crashes or freezes, it creates a report that can, optionally, be sent to us to help us diagnose and fix whatever caused the problem. This report contains technical information about your computer system and the event causing the problem. The data can't be used to identify you.
-
-We use a 3rd party service to store these reports. You can choose whether to send us these reports. Even if you have chosen to send reports in the past, you can turn off future reports in app settings.
+We use a third-party service to store these reports. You have the choice of whether to send these reports to us. You can change this preference at any time in the app settings.
 
 ### Product Analytics
 
-The app sends us anonymous reports to alert us to product problems and necessary improvements. The report only describes general use of the app, such as a general range of how much time you spend in the app, a general range of how many notes were viwed, and whether features like push notifications are switched on.  The data are not personal, and cannot be combined to identify you. You can deactivate analytics in Settings.
+The app sends us anonymous reports to help identify product issues and areas for improvement. These reports include general information such as the amount of time spent in the app and feature usage, but do not contain any personal data. You can deactivate the sending of analytics data in the app settings.
 
-### Your feedback
+### Your Feedback
 
-If you write feedback for Arcade, we will use this to improve the product.
+If you provide feedback for Arcade, we will use this information to improve the product. By submitting feedback, you grant us the right to use your feedback for any purpose without any obligation to compensate you.
 
-### Nightly, Dev, and Beta versions
+### Nightly, Dev, and Beta Versions
 
-Nightly, dev and beta versions of the Arcade app are experimental previews. They allow us to test new features so that we can find and fix errors before releasing a new version of the Arcade app. These test versions of the App may automatically send crash reports or additional analytics to Arcade so that we can identify and fix problems. A crash report can contain personal information. 
+Nightly, Dev, and Beta versions of the Arcade app are experimental previews that allow us to test new features. This helps us identify and rectify issues before releasing a new version of the Arcade app. These test versions of the app may automatically send crash reports or additional analytics to Arcade, which may contain personal information.
 
-You can switch off "Automatically send usage statistics and crash reports" in settings.   The production version of the App does not have this feature.
+You can disable the "Automatically send usage statistics and crash reports" option in the settings. This feature is not available in the production version of the app.
+
+## Legal Disclaimer
+------------------------------------------------------------------------------
+
+While we strive to protect your privacy and data, transmission over the internet is not completely secure. Therefore, we cannot guarantee the absolute security of your data transmitted to our app; any transmission is at your own risk.
+
+We reserve the right to update or change our Privacy Policy at any time. We will notify you of any changes by posting the new Privacy Policy on this page. Your continued use of the service after we post any modifications to the Privacy Policy on this page will constitute your acknowledgment of the modifications and your consent to abide and be bound by the modified Privacy Policy.
+
+If you have any questions or concerns regarding this Privacy Policy, please contact us at [insert contact email].
+
