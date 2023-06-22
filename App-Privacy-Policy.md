@@ -13,7 +13,7 @@ We monitor user downloads and updates using standard app store metrics. The app 
 
 You can manually update to the latest version [here](https://github.com/ArcadeLabsInc/arcade/releases).
 
-### Encrypted Chat
+## Encrypted Chat
 
 The Arcade App employs NIP 112, NIP4, and an "improved NIP4 with blinded sender" to encrypt your data. Arcade does not obscure your IP address. The relay you are connected to will be aware that you are sending encrypted messages but will not be able to decrypt them. 
 
@@ -42,21 +42,21 @@ The Arcade Trust Service is an API endpoint allowing the Arcade app to query soc
 ## How We Improve Arcade
 ------------------------------------------------------------------------------
 
-### Diagnostic Reports
+## Diagnostic Reports
 
 If Arcade crashes or freezes, it generates a report that can be optionally sent tous to help diagnose and resolve the issue. This report contains technical information about your device and the event that caused the problem, but does not include data that can be used to identify you.
 
 We use a third-party service to store these reports. You have the choice of whether to send these reports to us. You can change this preference at any time in the app settings.
 
-### Product Analytics
+## Product Analytics
 
 The app sends us anonymous reports to help identify product issues and areas for improvement. These reports include general information such as the amount of time spent in the app and feature usage, but do not contain any personal data. You can deactivate the sending of analytics data in the app settings.
 
-### Your Feedback
+## Your Feedback
 
 If you provide feedback for Arcade, we will use this information to improve the product. By submitting feedback, you grant us the right to use your feedback for any purpose without any obligation to compensate you.
 
-### Nightly, Dev, and Beta Versions
+## Nightly, Dev, and Beta Versions
 
 Nightly, Dev, and Beta versions of the Arcade app are experimental previews that allow us to test new features. This helps us identify and rectify issues before releasing a new version of the Arcade app. These test versions of the app may automatically send crash reports or additional analytics to Arcade, which may contain personal information.
 
