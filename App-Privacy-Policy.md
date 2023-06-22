@@ -60,7 +60,7 @@ If you provide feedback for Arcade, we will use this information to improve the 
 
 Nightly, Dev, and Beta versions of the Arcade app are experimental previews that allow us to test new features. This helps us identify and rectify issues before releasing a new version of the Arcade app. These test versions of the app may automatically send crash reports or additional analytics to Arcade, which may contain personal information.
 
-You can disable the "Automatically send usage statistics and crash reports" option in the settings. This feature is not available in the production version of the app.
+You can disable the "Automatically send usage statistics and crash reports" option in the settings. The production version of the app does not automatically send crash reports.
 
 ## Legal Disclaimer
 ------------------------------------------------------------------------------
