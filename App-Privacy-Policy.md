@@ -69,5 +69,4 @@ While we strive to protect your privacy and data, transmission over the internet
 
 We reserve the right to update or change our Privacy Policy at any time. We will notify you of any changes by posting the new Privacy Policy on this page. Your continued use of the service after we post any modifications to the Privacy Policy on this page will constitute your acknowledgment of the modifications and your consent to abide and be bound by the modified Privacy Policy.
 
-If you have any questions or concerns regarding this Privacy Policy, please contact us at [insert contact email].
-
+If you have any questions or concerns regarding this Privacy Policy, please contact us at privacy@arcadelabs.co.
