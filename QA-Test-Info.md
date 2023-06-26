@@ -2,7 +2,8 @@ NOTE: In the future, we should use a QA platform of some kind.
 
 QA:
 
-- log in to the repo, check for pull requests
+- daily or on request (slack message)
+   - log in to the repo, check for pull requests
    - if the pull request doesn't have QA instructions, comment and request it
    - if the pull request has QA instructions, test those features, and also consider testing other features you think might be affected
    - post results to the pull request, along with your reasoning if any extra tests were done
