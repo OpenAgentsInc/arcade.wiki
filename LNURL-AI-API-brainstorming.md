@@ -40,7 +40,7 @@ in advance because lightning is fast and settlement is final.
 
 ## Step 4: Making Advance Payment
 
-The user uses LNURL to pay, in advance, for their expected usage. The payment should be enough to cover the future usage usage before the next payment.   An accurate estimation engine, that uses streams of requests and a geomentric mean and standard deviation should be suitable to predict the next 10 minutes of usage with a 99.999% certainty.   That gets paid for in advance.   A standard engine for this can be built and included with the protocol examples.
+The user uses LNURL to pay, in advance, for their expected usage. The payment should be enough to cover the future usage before the next payment.   An accurate estimation engine, that uses streams of requests and a geomentric mean and standard deviation should be suitable to predict the next 10 minutes of usage with a 99.999% certainty.   That gets paid for in advance.   A standard engine for this can be built and included with the protocol examples.
 
 ## Step 5: Hitting the AI Model
 
