@@ -18,7 +18,7 @@ A user wants to hit an AI endpoint, so they hit `api.whatever.com/.well-known/ln
   ],
   "lnurl": "<lnurl for payment>"
 }
-
+```
 
 
 ## Step 2: Initiating the LNURL Protocol
