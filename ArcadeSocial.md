@@ -174,6 +174,12 @@ This icon is positioned next to the user's username/NIP-05 identifier.
 
 Instead of using the numeric social reputation, we use an icon that represents a ranking of the user through a static hierarchy of symbols. We may decide to give these symbols names at some point, solidifying their status as rankings in the Arcade ecosystem.
 
+It is important to show users this symbol hierarchy if they click onto a ranking so that they can understand where a symbol falls on a general gradient from "bad" to "good" without showing the users numbers that may improperly alter their perception of the ranking.
+
+Colors may also be implemented as a non-numeric way to aid in the communication of one's rank, in addition to the symbols.
+
 ### Level
 
 An additional metric to assess other users is by their number of completed trades. Using each trade as 1 experience point, we can create a level system where Arcade users can level up! This level will be shown as a number for their currently attained level, as well as a progress bar to show their progress toward their next level.
+
+This level and progress bar will be shown next to the rank icon under the username.
