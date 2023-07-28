@@ -176,7 +176,7 @@ Instead of using the numeric social reputation, we use an icon that represents a
 
 It is important to show users this symbol hierarchy if they click onto a ranking so that they can understand where a symbol falls on a general gradient from "bad" to "good" without showing the users numbers that may improperly alter their perception of the ranking.
 
-Colors may also be implemented as a non-numeric way to aid in the communication of one's rank, in addition to the symbols.
+Color gradients and other thematic design elements may also be implemented as a non-numeric way to aid in the communication of one's rank, in addition to the symbols.
 
 ### Level
 
