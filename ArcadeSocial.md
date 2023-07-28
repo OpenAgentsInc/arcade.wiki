@@ -31,10 +31,10 @@ Here is an example of a rating event that assigns a rating to another user (eval
         content: <optional message>
 	}
 
-`<quality>` is a number between 0 and 1 inclusive
-`<evaluee pubkey>` is the hex public key that you are rating
-`<optional message>` is a public message that goes with your rating
-`<completed trade event>` is an event ID that represents the completed trade
+- `<quality>` is a number between 0 and 1 inclusive
+- `<evaluee pubkey>` is the hex public key that you are rating
+- `<optional message>` is a public message that goes with your rating
+- `<completed trade event>` is an event ID that represents the completed trade
 
 The first `l` tag parameter is `trade`, which is the rating label that the `quality` amount is applied to. In Arcade, the `trade` label is used to evaluate your counterparty after the trade has been completed.
 
